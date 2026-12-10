@@ -1,0 +1,44 @@
+# Live Wall Sign
+
+> Wall maps whose lights show live status, designed and made by Encinitas 3D in Encinitas, California: ski trail maps with an LED at every lift lit by live lift status (24 mountains), and a live San Diego COASTER train map. Bought from encinitas3d.com, or by email (info@encinitas3d.com) for mountains without a store listing.
+
+Lift colours: green open, dark blue hold (weather hold or expected), red closed, white when the map cannot read the status. Lift maps check every 60 s; the COASTER map every 30 s. Wi-Fi 2.4 GHz, over-the-air updates. Not affiliated with any resort or transit agency.
+
+## Pages
+
+- [Home](https://livewallsign.com/): Wall maps with live lights: a lift map for 24 ski mountains, each lift lit by live status, and a live San Diego COASTER train map. Made in California.
+- [Live lift maps](https://livewallsign.com/lift-maps/): Ski trail maps with an LED at every lift, lit by live lift status over Wi-Fi. 24 mountains in Utah, Colorado, California, Canada, Montana and Virginia.
+- [San Diego COASTER live train map](https://livewallsign.com/train-maps/coaster/): The San Diego COASTER line in 34 LEDs across 8 stations: every train lit live, red northbound, green southbound. From $159.
+
+## Lift maps, one per mountain
+
+- [Snowbird](https://livewallsign.com/lift-maps/snowbird/): A Snowbird trail map with an LED at each of its 11 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Alta](https://livewallsign.com/lift-maps/alta/): A Alta trail map with an LED at each of its 5 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Brighton](https://livewallsign.com/lift-maps/brighton/): A Brighton trail map with an LED at each of its 6 lifts, lit green, blue or red by live lift status over Wi-Fi. Price by email.
+- [Solitude](https://livewallsign.com/lift-maps/solitude/): A Solitude trail map with an LED at each of its 8 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Little Cottonwood](https://livewallsign.com/lift-maps/little-cottonwood/): A Little Cottonwood trail map with an LED at each of its 16 lifts, lit green, blue or red by live lift status over Wi-Fi. Price by email.
+- [Big Cottonwood](https://livewallsign.com/lift-maps/big-cottonwood/): A Big Cottonwood trail map with an LED at each of its 14 lifts, lit green, blue or red by live lift status over Wi-Fi. Price by email.
+- [Cottonwood Canyons](https://livewallsign.com/lift-maps/cottonwood-canyons/): A Cottonwood Canyons trail map with an LED at each of its 30 lifts, lit green, blue or red by live lift status over Wi-Fi. Price by email.
+- [Steamboat](https://livewallsign.com/lift-maps/steamboat/): A Steamboat trail map with an LED at each of its 18 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Winter Park](https://livewallsign.com/lift-maps/winter-park/): A Winter Park trail map with an LED at each of its 20 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Arapahoe Basin](https://livewallsign.com/lift-maps/arapahoe-basin/): A Arapahoe Basin trail map with an LED at each of its 6 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Vail](https://livewallsign.com/lift-maps/vail/): A live lift map of Vail, Colorado: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Breckenridge](https://livewallsign.com/lift-maps/breckenridge/): A live lift map of Breckenridge, Colorado: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Keystone](https://livewallsign.com/lift-maps/keystone/): A live lift map of Keystone, Colorado: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Snowmass](https://livewallsign.com/lift-maps/snowmass/): A live lift map of Snowmass, Colorado: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Mammoth](https://livewallsign.com/lift-maps/mammoth/): A Mammoth Mountain trail map with an LED at each of its 25 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [China Peak](https://livewallsign.com/lift-maps/china-peak/): A China Peak trail map with an LED at each of its 6 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Bear Valley](https://livewallsign.com/lift-maps/bear-valley/): A Bear Valley trail map with an LED at each of its 7 lifts, lit green, blue or red by live lift status over Wi-Fi. From $199.
+- [Mountain High](https://livewallsign.com/lift-maps/mountain-high/): A Mountain High trail map with an LED at each of its 10 lifts, lit green, blue or red by live lift status over Wi-Fi. Price by email.
+- [Palisades Tahoe](https://livewallsign.com/lift-maps/palisades-tahoe/): A live lift map of Palisades Tahoe, California: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Big Sky](https://livewallsign.com/lift-maps/big-sky/): A live lift map of Big Sky, Montana: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Whistler](https://livewallsign.com/lift-maps/whistler/): A live lift map of Whistler, British Columbia: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Lake Louise](https://livewallsign.com/lift-maps/lake-louise/): A live lift map of Lake Louise, Alberta: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Sunshine Village](https://livewallsign.com/lift-maps/sunshine-village/): A live lift map of Sunshine Village, Alberta: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+- [Bryce Resort](https://livewallsign.com/lift-maps/bryce-resort/): A live lift map of Bryce Resort, Virginia: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+
+## Optional
+
+- [Full text](https://livewallsign.com/llms-full.txt): every page's specs and FAQ in one Markdown file
+- [myDeskMeter](https://mydeskmeter.com/): Wi-Fi desk displays from the same maker
+- [Store](https://encinitas3d.com/live-wall-maps/): live wall maps on encinitas3d.com

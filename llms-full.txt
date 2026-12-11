@@ -1,26 +1,26 @@
 # Live Wall Sign: full text
 
-Store prices as of December 10, 2026. Source: https://livewallsign.com/
+Store prices as of December 11, 2026. Source: https://livewallsign.com/
 
 ## Live Wall Sign: Live Lift Maps and Train Maps
 
 URL: https://livewallsign.com/
 
-Wall maps with live lights: a lift map for 24 ski mountains, each lift lit by live status, and a live San Diego COASTER train map. Made in California.
+Wall maps with live lights: a lift map for 29 ski mountains, each lift lit by live status, and a live San Diego COASTER train map. Made in California.
 
 Live Wall Sign makes wall maps whose lights show live status, by Encinitas 3D (Encinitas, California).
 
-- Lift maps: 24 ski mountains (14 boards drawn, 10 open to order). One LED per lift.
+- Lift maps: 29 ski mountains (14 boards drawn, 15 open to order). One LED per lift.
 
 - San Diego COASTER train map: 34 LEDs, 8 stations.
 
 ### FAQ
 
 **What is a live wall sign?**
-A map you hang on the wall whose lights show live status: every lift on a ski mountain (24 mountains so far), or every San Diego COASTER train. It connects to your Wi-Fi and updates itself all day.
+A map you hang on the wall whose lights show live status: every lift on a ski mountain (29 mountains so far), or every San Diego COASTER train. It connects to your Wi-Fi and updates itself all day.
 
 **Which mountains do you make?**
-24 so far: Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Steamboat, Winter Park, Arapahoe Basin, Vail, Breckenridge, Keystone, Snowmass, Mammoth, China Peak, Bear Valley, Mountain High, Palisades Tahoe, Big Sky, Whistler, Lake Louise, Sunshine Village, Bryce Resort. Not on the list? Email us your home hill.
+29 so far: Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Park City, Steamboat, Winter Park, Arapahoe Basin, Vail, Breckenridge, Keystone, Snowmass, Copper Mountain, Mammoth, China Peak, Bear Valley, Mountain High, Palisades Tahoe, Big Sky, Jackson Hole, Whistler, Lake Louise, Sunshine Village, Bryce Resort, Sugarloaf, Stratton. Not on the list? Email us your home hill.
 
 **What do the lift colours mean?**
 Green: open. Dark blue: weather hold or expected. Red: closed. White: the map could not read the status.
@@ -34,20 +34,20 @@ From our store, encinitas3d.com. Mountains without a store listing are ordered b
 **Do you make desk displays too?**
 Yes: small Wi-Fi desk displays for stocks, sports scores, social counts and Claude usage, at mydeskmeter.com.
 
-## Live Lift Maps for 24 Ski Mountains | Live Wall Sign
+## Live Lift Maps for 29 Ski Mountains | Live Wall Sign
 
 URL: https://livewallsign.com/lift-maps/
 
-Ski trail maps with an LED at every lift, lit by live lift status over Wi-Fi. 24 mountains in Utah, Colorado, California, Canada, Montana and Virginia.
+Ski trail maps with an LED at every lift, lit by live lift status over Wi-Fi. 29 mountains across the US West, Canada and the East Coast.
 
-24 mountains. Listed in the store (live price): Snowbird (From $199), Alta (From $199), Solitude (From $199), Steamboat (From $199), Winter Park (From $199), Arapahoe Basin (From $199), Mammoth (From $199), China Peak (From $199), Bear Valley (From $199).
+29 mountains. Listed in the store (live price): Snowbird (From $199), Alta (From $199), Solitude (From $199), Steamboat (From $199), Winter Park (From $199), Arapahoe Basin (From $199), Mammoth (From $199), China Peak (From $199), Bear Valley (From $199).
 
-Email to order: Brighton, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Vail, Breckenridge, Keystone, Snowmass, Mountain High, Palisades Tahoe, Big Sky, Whistler, Lake Louise, Sunshine Village, Bryce Resort.
+Email to order: Brighton, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Park City, Vail, Breckenridge, Keystone, Snowmass, Copper Mountain, Mountain High, Palisades Tahoe, Big Sky, Jackson Hole, Whistler, Lake Louise, Sunshine Village, Bryce Resort, Sugarloaf, Stratton.
 
 ### FAQ
 
 **How much is a lift map?**
-Listed mountains are from $199 in our store (black sign only), more with a stained wood backing. Store prices as of December 10, 2026. Mountains without a listing: we confirm the price by email.
+Listed mountains are from $199 in our store (black sign only), more with a stained wood backing. Store prices as of December 11, 2026. Mountains without a listing: we confirm the price by email.
 
 **How long does it take?**
 Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -77,7 +77,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 11. Each lift on the board has its own LED: Chickadee, Peruvian, Aerial Tram, Wilbere, Mid-Gad, Gadzoom, Gad 2, Baby Thunder, Little Cloud, Baldy, Mineral Basin.
 
 **How much is the Snowbird lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -107,7 +107,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 5. Each lift on the board has its own LED: Sunnyside, Collins, Wildcat, Sugarloaf, Supreme.
 
 **How much is the Alta lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -167,7 +167,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 8. Each lift on the board has its own LED: Apex Express, Sunrise, Link, Moonbeam Express, Eagle Express, Powderhorn II, Summit Express, Honeycomb Return.
 
 **How much is the Solitude lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -271,6 +271,31 @@ It checks Cottonwood Canyons's live lift status every 60 seconds over 2.4 GHz Wi
 **Is this an official Cottonwood Canyons product?**
 No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Cottonwood Canyons.
 
+## Park City Live Lift Map, Made to Order | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/park-city/
+
+A live lift map of Park City, Utah: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+
+Open to order by email (info@encinitas3d.com). Live feed read December 8, 2026: 44 lifts. Ships: Made to order, about 2 weeks, then shipped.
+
+### FAQ
+
+**Can I get a live lift map of Park City?**
+Yes. Park City is open to order: email info@encinitas3d.com and we confirm the price and date, draw the board and make it in about 2 weeks.
+
+**How do you know the Park City map will work?**
+Before we offer a mountain we read its live lift status through our own software. On December 8, 2026, Park City's feed listed 44 lifts, each with a status we recognise.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Why is there no picture yet?**
+The board is drawn when it is ordered. You see the layout before we make it.
+
+**Is this an official Park City product?**
+No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Park City.
+
 ## Steamboat Live Lift Map: 18 Lifts Lit | Live Wall Sign
 
 URL: https://livewallsign.com/lift-maps/steamboat/
@@ -287,7 +312,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 18. Each lift on the board has its own LED: Wild Blue Gondola Lower, Christie Peak Express, Steamboat Gondola, Bashor, Wild Blue Gondola Upper, Greenhorn Ranch Express, Thunderhead Express, Pony Express, Storm Peak Express, Four Points, Burgess Creek, Bar-UE, Elkhead Express, Sundown Express, South Peak, Sunshine Express, Morningside, Mahogany Ridge Express.
 
 **How much is the Steamboat lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -317,7 +342,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 20. Each lift on the board has its own LED: Eagle Wind, Hi-Lonesome Express, Olympia Express, Looking Glass, Wild Spur Express, Prospector Express, Discovery, Explorer Express, Endeavour, Gemini Express, Arrow, Gondola, Cabriolet, Iron Horse, Galloping Goose, Pony Express, Super Gauge Express, Challenger, Sunnyside Express, Panoramic Express.
 
 **How much is the Winter Park lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -347,7 +372,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 6. Each lift on the board has its own LED: Black Mountain Express Lift, Molly Hogan Lift, Pallavicini Lift, Lenawee Express Lift, Beavers, Zuma Lift.
 
 **How much is the Arapahoe Basin lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -461,6 +486,31 @@ The board is drawn when it is ordered. You see the layout before we make it.
 **Is this an official Snowmass product?**
 No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Snowmass.
 
+## Copper Mountain Live Lift Map, Made to Order
+
+URL: https://livewallsign.com/lift-maps/copper-mountain/
+
+A live lift map of Copper Mountain, Colorado: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+
+Open to order by email (info@encinitas3d.com). Live feed read December 8, 2026: 23 lifts. Ships: Made to order, about 2 weeks, then shipped.
+
+### FAQ
+
+**Can I get a live lift map of Copper Mountain?**
+Yes. Copper Mountain is open to order: email info@encinitas3d.com and we confirm the price and date, draw the board and make it in about 2 weeks.
+
+**How do you know the Copper Mountain map will work?**
+Before we offer a mountain we read its live lift status through our own software. On December 8, 2026, Copper Mountain's feed listed 23 lifts, each with a status we recognise.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Why is there no picture yet?**
+The board is drawn when it is ordered. You see the layout before we make it.
+
+**Is this an official Copper Mountain product?**
+No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Copper Mountain.
+
 ## Mammoth Mountain Live Lift Map: 25 Lifts Lit
 
 URL: https://livewallsign.com/lift-maps/mammoth/
@@ -477,7 +527,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 25. Each lift on the board has its own LED: Broadway Express 1, Canyon Express 16, Chair 12, Chair 13, Chair 14, Chair 20, Chair 21, Chair 22, Chair 23, Chair 25, Chair 7, Chair 8, Cloud Nine Express 9, Discovery Express 11, Eagle Express 15, Face Lift Express 3, Gold Rush Express 10, High 5 Express, Panorama Lower, Panorama Upper, Roller Coaster Express 4, Schoolyard Express 17, Stump Alley Express 2, Unbound Express 6, Village Gondola.
 
 **How much is the Mammoth lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 In stock, ships now.
@@ -507,7 +557,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 6. Each lift on the board has its own LED: Summit, Canyon, Park, Buckhorn, Peak, Lakeview.
 
 **How much is the China Peak lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -537,7 +587,7 @@ Price: From $199 (Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only 
 7. Each lift on the board has its own LED: Polar Express, Pooh, Grizzly, Cub, Mokelumne Express, Super Cub, Koala.
 
 **How much is the Bear Valley lift map?**
-From $199 in our store, as of December 10, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
+From $199 in our store, as of December 11, 2026: Natural Stain $279; Pine Stain $279; No Wood, Black Sign Only $199.
 
 **How long does it take to arrive?**
 Made to order, about 2 weeks, then shipped. Ordering a gift? Email us first and we will tell you whether it makes your date.
@@ -630,6 +680,31 @@ The board is drawn when it is ordered. You see the layout before we make it.
 
 **Is this an official Big Sky product?**
 No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Big Sky.
+
+## Jackson Hole Live Lift Map, Made to Order | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/jackson-hole/
+
+A live lift map of Jackson Hole, Wyoming: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+
+Open to order by email (info@encinitas3d.com). Live feed read December 8, 2026: 13 lifts. Ships: Made to order, about 2 weeks, then shipped.
+
+### FAQ
+
+**Can I get a live lift map of Jackson Hole?**
+Yes. Jackson Hole is open to order: email info@encinitas3d.com and we confirm the price and date, draw the board and make it in about 2 weeks.
+
+**How do you know the Jackson Hole map will work?**
+Before we offer a mountain we read its live lift status through our own software. On December 8, 2026, Jackson Hole's feed listed 13 lifts, each with a status we recognise.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Why is there no picture yet?**
+The board is drawn when it is ordered. You see the layout before we make it.
+
+**Is this an official Jackson Hole product?**
+No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Jackson Hole.
 
 ## Whistler Live Lift Map, Made to Order | Live Wall Sign
 
@@ -731,6 +806,925 @@ The board is drawn when it is ordered. You see the layout before we make it.
 **Is this an official Bryce Resort product?**
 No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Bryce Resort.
 
+## Sugarloaf Live Lift Map, Made to Order | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/sugarloaf/
+
+A live lift map of Sugarloaf, Maine: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+
+Open to order by email (info@encinitas3d.com). Live feed read December 8, 2026: 15 lifts. Ships: Made to order, about 2 weeks, then shipped.
+
+### FAQ
+
+**Can I get a live lift map of Sugarloaf?**
+Yes. Sugarloaf is open to order: email info@encinitas3d.com and we confirm the price and date, draw the board and make it in about 2 weeks.
+
+**How do you know the Sugarloaf map will work?**
+Before we offer a mountain we read its live lift status through our own software. On December 8, 2026, Sugarloaf's feed listed 15 lifts, each with a status we recognise.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Why is there no picture yet?**
+The board is drawn when it is ordered. You see the layout before we make it.
+
+**Is this an official Sugarloaf product?**
+No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Sugarloaf.
+
+## Stratton Live Lift Map, Made to Order | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/stratton/
+
+A live lift map of Stratton, Vermont: an LED at every lift, lit by live lift status over Wi-Fi. Open to order; made in about 2 weeks.
+
+Open to order by email (info@encinitas3d.com). Live feed read December 8, 2026: 14 lifts. Ships: Made to order, about 2 weeks, then shipped.
+
+### FAQ
+
+**Can I get a live lift map of Stratton?**
+Yes. Stratton is open to order: email info@encinitas3d.com and we confirm the price and date, draw the board and make it in about 2 weeks.
+
+**How do you know the Stratton map will work?**
+Before we offer a mountain we read its live lift status through our own software. On December 8, 2026, Stratton's feed listed 14 lifts, each with a status we recognise.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Why is there no picture yet?**
+The board is drawn when it is ordered. You see the layout before we make it.
+
+**Is this an official Stratton product?**
+No. It is independently designed and made by Encinitas 3D and is not affiliated with or endorsed by Stratton.
+
+## Utah Ski Lift Maps, Live Status | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/utah/
+
+Live lift maps for 8 Utah mountains, every lift lit green, blue or red by its live status over Wi-Fi. Made in California.
+
+8 mountains: Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Park City.
+
+### FAQ
+
+**Which Utah mountains do you make a live lift map for?**
+8: Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Park City. Not on the list? Email us your home hill.
+
+**How much is an Utah lift map?**
+Mountains with a store listing start at $199 (black sign only), more with a stained wood backing. The rest we price by email.
+
+**How long does it take?**
+Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Are these official Utah resort products?**
+No. They are independently designed and made by Encinitas 3D and are not affiliated with or endorsed by any resort.
+
+## Colorado Ski Lift Maps, Live Status | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/colorado/
+
+Live lift maps for 8 Colorado mountains, every lift lit green, blue or red by its live status over Wi-Fi. Made in California.
+
+8 mountains: Steamboat, Winter Park, Arapahoe Basin, Vail, Breckenridge, Keystone, Snowmass, Copper Mountain.
+
+### FAQ
+
+**Which Colorado mountains do you make a live lift map for?**
+8: Steamboat, Winter Park, Arapahoe Basin, Vail, Breckenridge, Keystone, Snowmass, Copper Mountain. Not on the list? Email us your home hill.
+
+**How much is a Colorado lift map?**
+Mountains with a store listing start at $199 (black sign only), more with a stained wood backing. The rest we price by email.
+
+**How long does it take?**
+Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Are these official Colorado resort products?**
+No. They are independently designed and made by Encinitas 3D and are not affiliated with or endorsed by any resort.
+
+## California Ski Lift Maps, Live Status | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/california/
+
+Live lift maps for 5 California mountains, every lift lit green, blue or red by its live status over Wi-Fi. Made in California.
+
+5 mountains: Mammoth, China Peak, Bear Valley, Mountain High, Palisades Tahoe.
+
+### FAQ
+
+**Which California mountains do you make a live lift map for?**
+5: Mammoth, China Peak, Bear Valley, Mountain High, Palisades Tahoe. Not on the list? Email us your home hill.
+
+**How much is a California lift map?**
+Mountains with a store listing start at $199 (black sign only), more with a stained wood backing. The rest we price by email.
+
+**How long does it take?**
+Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Are these official California resort products?**
+No. They are independently designed and made by Encinitas 3D and are not affiliated with or endorsed by any resort.
+
+## Canada Ski Lift Maps, Live Status | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/canada/
+
+Live lift maps for 3 Canada mountains: Whistler, Lake Louise, Sunshine Village. Every lift lit green, blue or red by live status.
+
+3 mountains: Whistler, Lake Louise, Sunshine Village.
+
+### FAQ
+
+**Which Canada mountains do you make a live lift map for?**
+3: Whistler, Lake Louise, Sunshine Village. Not on the list? Email us your home hill.
+
+**How much is a Canada lift map?**
+Mountains with a store listing start at $199 (black sign only), more with a stained wood backing. The rest we price by email.
+
+**How long does it take?**
+Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Are these official Canada resort products?**
+No. They are independently designed and made by Encinitas 3D and are not affiliated with or endorsed by any resort.
+
+## East Coast Ski Lift Maps, Live Status | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/east-coast/
+
+Live lift maps for 3 East Coast mountains: Bryce Resort, Sugarloaf, Stratton. Every lift lit green, blue or red by live status.
+
+3 mountains: Bryce Resort, Sugarloaf, Stratton.
+
+### FAQ
+
+**Which East Coast mountains do you make a live lift map for?**
+3: Bryce Resort, Sugarloaf, Stratton. Not on the list? Email us your home hill.
+
+**How much is an East Coast lift map?**
+Mountains with a store listing start at $199 (black sign only), more with a stained wood backing. The rest we price by email.
+
+**How long does it take?**
+Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Are these official East Coast resort products?**
+No. They are independently designed and made by Encinitas 3D and are not affiliated with or endorsed by any resort.
+
+## Ikon Pass Mountains: Live Lift Maps | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/ikon-pass/
+
+Live lift maps for 20 Ikon Pass mountains, every lift lit green, blue or red by its live status over Wi-Fi. Made in California.
+
+20 mountains: Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Steamboat, Winter Park, Arapahoe Basin, Snowmass, Copper Mountain, Mammoth, Palisades Tahoe, Big Sky, Jackson Hole, Lake Louise, Sunshine Village, Sugarloaf, Stratton.
+
+### FAQ
+
+**Which Ikon Pass mountains do you make a live lift map for?**
+20: Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Steamboat, Winter Park, Arapahoe Basin, Snowmass, Copper Mountain, Mammoth, Palisades Tahoe, Big Sky, Jackson Hole, Lake Louise, Sunshine Village, Sugarloaf, Stratton. Not on the list? Email us your home hill.
+
+**How much is an Ikon Pass lift map?**
+Mountains with a store listing start at $199 (black sign only), more with a stained wood backing. The rest we price by email.
+
+**How long does it take?**
+Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Do I need an Ikon Pass to use the map?**
+No. The map shows each lift's live status whether or not you hold a pass. We group these mountains by pass because many skiers ride one. Pass lineups change each season: check the Ikon Pass's own site for access.
+
+**Is this an official Ikon Pass product?**
+No. Live Wall Sign maps are made by Encinitas 3D and are not affiliated with or endorsed by the Ikon Pass or any resort on it.
+
+## Epic Pass Mountains: Live Lift Maps | Live Wall Sign
+
+URL: https://livewallsign.com/lift-maps/epic-pass/
+
+Live lift maps for 5 Epic Pass mountains: Park City, Vail, Breckenridge, Keystone, Whistler. Every lift lit green, blue or red by live status.
+
+5 mountains: Park City, Vail, Breckenridge, Keystone, Whistler.
+
+### FAQ
+
+**Which Epic Pass mountains do you make a live lift map for?**
+5: Park City, Vail, Breckenridge, Keystone, Whistler. Not on the list? Email us your home hill.
+
+**How much is an Epic Pass lift map?**
+Mountains with a store listing start at $199 (black sign only), more with a stained wood backing. The rest we price by email.
+
+**How long does it take?**
+Mammoth is in stock and ships now. Every other mountain is made to order: about 2 weeks to make, then shipping.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Do I need an Epic Pass to use the map?**
+No. The map shows each lift's live status whether or not you hold a pass. We group these mountains by pass because many skiers ride one. Pass lineups change each season: check the Epic Pass's own site for access.
+
+**Is this an official Epic Pass product?**
+No. Live Wall Sign maps are made by Encinitas 3D and are not affiliated with or endorsed by the Epic Pass or any resort on it.
+
+## Live Lift Status for 22 Ski Mountains | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/
+
+Live lift status for 22 ski mountains on one page: every lift lit green, blue or red with its current status. Utah, Colorado, California, Canada and more.
+
+Live lift status pages for 22 mountains, refreshed about every 20 minutes.
+
+### FAQ
+
+**Where does this lift status come from?**
+From each resort's own public lift status, read by our server and refreshed about every 20 minutes. Open the page and it re-checks every minute.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Why are most lifts red?**
+Lifts close overnight and out of season, so outside operating hours most lifts read closed. Check back after the lifts start turning.
+
+**Can I have this on my wall?**
+Yes. Each mountain is a trail map with an LED at every lift that reads its own live status over your Wi-Fi every minute. See the lift maps.
+
+**Is this official resort information?**
+No. It is read from each resort's public data and may lag or differ; the resort's own report is the authority. Live Wall Sign is not affiliated with any resort.
+
+## Snowbird Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/snowbird/
+
+Snowbird lift status, live: all 11 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+11 lifts: Chickadee, Peruvian, Aerial Tram, Wilbere, Mid-Gad, Gadzoom, Gad 2, Baby Thunder, Little Cloud, Baldy, Mineral Basin.
+
+### FAQ
+
+**Is Snowbird open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 11 lifts read open, 6 on hold and 5 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Snowbird lift status updated?**
+Our server reads Snowbird's public lift status and this page refreshes from it about every 20 minutes. A Snowbird wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Snowbird?**
+Yes: from $199, made to order in about 2 weeks. See the Snowbird lift map.
+
+**Is this the official Snowbird lift report?**
+No. It is read from Snowbird's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Snowbird.
+
+## Alta Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/alta/
+
+Alta lift status, live: all 5 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+5 lifts: Sunnyside, Collins, Wildcat, Sugarloaf, Supreme.
+
+### FAQ
+
+**Is Alta open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 5 lifts read open, 0 on hold and 5 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Alta lift status updated?**
+Our server reads Alta's public lift status and this page refreshes from it about every 20 minutes. A Alta wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Alta?**
+Yes: from $199, made to order in about 2 weeks. See the Alta lift map.
+
+**Is this the official Alta lift report?**
+No. It is read from Alta's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Alta.
+
+## Brighton Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/brighton/
+
+Brighton lift status, live: all 6 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+6 lifts: Great Western Express, Explorer, Majestic, Crest 6, Milly Express, Snake Creek.
+
+### FAQ
+
+**Is Brighton open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 6 lifts read open, 0 on hold and 6 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Brighton lift status updated?**
+Our server reads Brighton's public lift status and this page refreshes from it about every 20 minutes. A Brighton wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Brighton?**
+Yes: priced by email, made to order in about 2 weeks. See the Brighton lift map.
+
+**Is this the official Brighton lift report?**
+No. It is read from Brighton's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Brighton.
+
+## Solitude Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/solitude/
+
+Solitude lift status, live: all 8 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+8 lifts: Apex Express, Sunrise, Link, Moonbeam Express, Eagle Express, Powderhorn II, Summit Express, Honeycomb Return.
+
+### FAQ
+
+**Is Solitude open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 8 lifts read open, 0 on hold and 8 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Solitude lift status updated?**
+Our server reads Solitude's public lift status and this page refreshes from it about every 20 minutes. A Solitude wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Solitude?**
+Yes: from $199, made to order in about 2 weeks. See the Solitude lift map.
+
+**Is this the official Solitude lift report?**
+No. It is read from Solitude's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Solitude.
+
+## Little Cottonwood Lift Status, Live | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/little-cottonwood/
+
+Little Cottonwood lift status, live: all 16 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+16 lifts: Supreme, Sugarloaf, Sunnyside, Wildcat, Collins, Peruvian, Chickadee, Aerial Tram, Mid-Gad, Gadzoom, Wilbere, Gad 2, Baby Thunder, Little Cloud, Baldy, Mineral Basin.
+
+### FAQ
+
+**Is Little Cottonwood open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 16 lifts read open, 6 on hold and 10 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Little Cottonwood lift status updated?**
+Our server reads Little Cottonwood's public lift status and this page refreshes from it about every 20 minutes. A Little Cottonwood wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Little Cottonwood?**
+Yes: priced by email, made to order in about 2 weeks. See the Little Cottonwood lift map.
+
+**Is this the official Little Cottonwood lift report?**
+No. It is read from Little Cottonwood's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Little Cottonwood.
+
+## Big Cottonwood Lift Status, Live | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/big-cottonwood/
+
+Big Cottonwood lift status, live: all 14 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+14 lifts: Sunrise, Apex Express, Link, Moonbeam Express, Eagle Express, Powderhorn II, Summit Express, Honeycomb Return, Milly Express, Explorer, Crest 6, Majestic, Great Western Express, Snake Creek.
+
+### FAQ
+
+**Is Big Cottonwood open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 14 lifts read open, 0 on hold and 14 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Big Cottonwood lift status updated?**
+Our server reads Big Cottonwood's public lift status and this page refreshes from it about every 20 minutes. A Big Cottonwood wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Big Cottonwood?**
+Yes: priced by email, made to order in about 2 weeks. See the Big Cottonwood lift map.
+
+**Is this the official Big Cottonwood lift report?**
+No. It is read from Big Cottonwood's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Big Cottonwood.
+
+## Cottonwood Canyons Lift Status, Live | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/cottonwood-canyons/
+
+Cottonwood Canyons lift status, live: all 30 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+30 lifts: Great Western Express, Explorer, Majestic, Crest 6, Snake Creek, Milly Express, Summit Express, Sunrise, Apex Express, Link, Moonbeam Express, Powderhorn II, Eagle Express, Honeycomb Return, Sunnyside, Wildcat, Collins, Peruvian, Aerial Tram, Chickadee, Wilbere, Gadzoom, Mid-Gad, Gad 2, Little Cloud, Baldy, Mineral Basin, Sugarloaf, Supreme, Baby Thunder.
+
+### FAQ
+
+**Is Cottonwood Canyons open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 30 lifts read open, 6 on hold and 24 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Cottonwood Canyons lift status updated?**
+Our server reads Cottonwood Canyons's public lift status and this page refreshes from it about every 20 minutes. A Cottonwood Canyons wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Cottonwood Canyons?**
+Yes: priced by email, made to order in about 2 weeks. See the Cottonwood Canyons lift map.
+
+**Is this the official Cottonwood Canyons lift report?**
+No. It is read from Cottonwood Canyons's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Cottonwood Canyons.
+
+## Steamboat Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/steamboat/
+
+Steamboat lift status, live: all 18 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+18 lifts: Wild Blue Gondola Lower, Christie Peak Express, Steamboat Gondola, Bashor, Wild Blue Gondola Upper, Greenhorn Ranch Express, Thunderhead Express, Pony Express, Storm Peak Express, Four Points, Burgess Creek, Bar-UE, Elkhead Express, Sundown Express, South Peak, Sunshine Express, Morningside, Mahogany Ridge Express.
+
+### FAQ
+
+**Is Steamboat open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 18 lifts read open, 0 on hold and 18 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Steamboat lift status updated?**
+Our server reads Steamboat's public lift status and this page refreshes from it about every 20 minutes. A Steamboat wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Steamboat?**
+Yes: from $199, made to order in about 2 weeks. See the Steamboat lift map.
+
+**Is this the official Steamboat lift report?**
+No. It is read from Steamboat's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Steamboat.
+
+## Winter Park Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/winter-park/
+
+Winter Park lift status, live: all 20 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+20 lifts: Eagle Wind, Hi-Lonesome Express, Olympia Express, Looking Glass, Wild Spur Express, Prospector Express, Discovery, Explorer Express, Endeavour, Gemini Express, Arrow, Gondola, Cabriolet, Iron Horse, Galloping Goose, Pony Express, Super Gauge Express, Challenger, Sunnyside Express, Panoramic Express.
+
+### FAQ
+
+**Is Winter Park open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 20 lifts read open, 0 on hold and 20 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Winter Park lift status updated?**
+Our server reads Winter Park's public lift status and this page refreshes from it about every 20 minutes. A Winter Park wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Winter Park?**
+Yes: from $199, made to order in about 2 weeks. See the Winter Park lift map.
+
+**Is this the official Winter Park lift report?**
+No. It is read from Winter Park's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Winter Park.
+
+## Arapahoe Basin Lift Status, Live | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/arapahoe-basin/
+
+Arapahoe Basin lift status, live: all 6 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+6 lifts: Black Mountain Express Lift, Molly Hogan Lift, Pallavicini Lift, Lenawee Express Lift, Beavers, Zuma Lift.
+
+### FAQ
+
+**Is Arapahoe Basin open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 6 lifts read open, 0 on hold and 6 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Arapahoe Basin lift status updated?**
+Our server reads Arapahoe Basin's public lift status and this page refreshes from it about every 20 minutes. A Arapahoe Basin wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Arapahoe Basin?**
+Yes: from $199, made to order in about 2 weeks. See the Arapahoe Basin lift map.
+
+**Is this the official Arapahoe Basin lift report?**
+No. It is read from Arapahoe Basin's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Arapahoe Basin.
+
+## Vail Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/vail/
+
+Vail lift status, live: all 25 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+25 lifts: Gondola One, Eagle Bahn Gondola #19, Born Free Express #8, Avanti Express #2, Pride Express #26, Cascade Village #20, Little Eagle #15, Game Creek Express #7, Wildwood Express #3, Mountaintop Express #4, Riva Bahn Express #6, Highline Express #10, Gopher Hill #12, Northwoods Express #11, Sourdough Express #14, High Noon Express #5, Sun Up Express #9, Sun Down Express #17, Mongolia Platter #22, Orient Express #21, Tea Cup Express #36, Wapiti Platter #24, Skyline Express #37, Earl's Express #38, Pete's Express #39.
+
+### FAQ
+
+**Is Vail open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 25 lifts read open, 0 on hold and 25 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Vail lift status updated?**
+Our server reads Vail's public lift status and this page refreshes from it about every 20 minutes. A Vail wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Vail?**
+Yes: priced by email, made to order in about 2 weeks. See the Vail lift map.
+
+**Is this the official Vail lift report?**
+No. It is read from Vail's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Vail.
+
+## Breckenridge Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/breckenridge/
+
+Breckenridge lift status, live: all 21 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+21 lifts: BreckConnect Gondola, Kensho SuperChair, Zendo Chair, Freedom SuperChair, Independence SuperChair, Colorado SuperChair, Five SuperChair, Peak 8 SuperConnect, Rip's Ride, Rocky Mountain SuperChair, Snowflake, Horseshoe Bowl T-Bar, 6-Chair, Imperial SuperChair, Beaver Run SuperChair, Mercury SuperChair, Quicksilver SuperChair, A-Chair, C-Chair, E-Chair, Falcon SuperChair.
+
+### FAQ
+
+**Is Breckenridge open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 21 lifts read open, 0 on hold and 21 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Breckenridge lift status updated?**
+Our server reads Breckenridge's public lift status and this page refreshes from it about every 20 minutes. A Breckenridge wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Breckenridge?**
+Yes: priced by email, made to order in about 2 weeks. See the Breckenridge lift map.
+
+**Is this the official Breckenridge lift report?**
+No. It is read from Breckenridge's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Breckenridge.
+
+## Keystone Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/keystone/
+
+Keystone lift status, live: all 13 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+13 lifts: River Run Gondola, Outpost Gondola, Summit Express, Montezuma Express, Peru Express, Ruby Express, Bergman Express, Discovery, Ranger, A-51, Santiago Express, Wayback, Outback Express.
+
+### FAQ
+
+**Is Keystone open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 13 lifts read open, 0 on hold and 13 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Keystone lift status updated?**
+Our server reads Keystone's public lift status and this page refreshes from it about every 20 minutes. A Keystone wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Keystone?**
+Yes: priced by email, made to order in about 2 weeks. See the Keystone lift map.
+
+**Is this the official Keystone lift report?**
+No. It is read from Keystone's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Keystone.
+
+## Snowmass Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/snowmass/
+
+Snowmass lift status, live: all 15 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+15 lifts: Village Express, Sky Cab Gondola, Elk Camp Gondola, Elk Camp Chairlift, Meadows Chairlift, Assay Hill, Two Creeks, Coney Express, Alpine Springs, Sheer Bliss, High Alpine, Cirque T-Bar, Big Burn, Sam's Knob, Campground.
+
+### FAQ
+
+**Is Snowmass open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 4 of 15 lifts read open, 0 on hold and 11 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Snowmass lift status updated?**
+Our server reads Snowmass's public lift status and this page refreshes from it about every 20 minutes. A Snowmass wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Snowmass?**
+Yes: priced by email, made to order in about 2 weeks. See the Snowmass lift map.
+
+**Is this the official Snowmass lift report?**
+No. It is read from Snowmass's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Snowmass.
+
+## China Peak Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/china-peak/
+
+China Peak lift status, live: all 6 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+6 lifts: Summit, Canyon, Park, Buckhorn, Peak, Lakeview.
+
+### FAQ
+
+**Is China Peak open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 4 of 6 lifts read open, 0 on hold and 2 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the China Peak lift status updated?**
+Our server reads China Peak's public lift status and this page refreshes from it about every 20 minutes. A China Peak wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of China Peak?**
+Yes: from $199, made to order in about 2 weeks. See the China Peak lift map.
+
+**Is this the official China Peak lift report?**
+No. It is read from China Peak's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by China Peak.
+
+## Bear Valley Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/bear-valley/
+
+Bear Valley lift status, live: all 7 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+7 lifts: Polar Express, Pooh, Grizzly, Cub, Mokelumne Express, Super Cub, Koala.
+
+### FAQ
+
+**Is Bear Valley open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 7 lifts read open, 0 on hold and 7 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Bear Valley lift status updated?**
+Our server reads Bear Valley's public lift status and this page refreshes from it about every 20 minutes. A Bear Valley wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Bear Valley?**
+Yes: from $199, made to order in about 2 weeks. See the Bear Valley lift map.
+
+**Is this the official Bear Valley lift report?**
+No. It is read from Bear Valley's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Bear Valley.
+
+## Palisades Tahoe Lift Status, Live | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/palisades-tahoe/
+
+Palisades Tahoe lift status, live: all 36 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+36 lifts: Resort Chair, First Venture, Far East Express, Red Dog, Aerial Tram, KT-22 Express, Wa She Shu, Funitel, Base to Base Gondola to Alpine, Exhibition, Olympic Lady, Headwall Express, Broken Arrow, Siberia Express, Big Blue Express, Gold Coast Express, Emigrant, Mountain Meadow, Solitude, Shirley Lake Express, Granite Chief, Silverado, Subway, Base to Base Gondola to Palisades, Summit Express, Roundhouse, Kangaroo, Meadow, Scott, Yellow, Treeline Cirque, Alpine Bowl Chair, Lakeview, Sherwood Express, Bailey's Beach, Belmont.
+
+### FAQ
+
+**Is Palisades Tahoe open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 36 lifts read open, 2 on hold and 34 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Palisades Tahoe lift status updated?**
+Our server reads Palisades Tahoe's public lift status and this page refreshes from it about every 20 minutes. A Palisades Tahoe wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Palisades Tahoe?**
+Yes: priced by email, made to order in about 2 weeks. See the Palisades Tahoe lift map.
+
+**Is this the official Palisades Tahoe lift report?**
+No. It is read from Palisades Tahoe's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Palisades Tahoe.
+
+## Big Sky Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/big-sky/
+
+Big Sky lift status, live: all 28 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+28 lifts: Lone Moose 3, Thunder Wolf 4, Southern Comfort 4, Sacajawea 3, Lewis and Clark 4, Cabin 3, Highlands 3, Bear Back, Ramcharger 8, Swift Current 6, Explorer Gondola, White Otter 2, Cascade 3, Little Thunder 2, Stagecoach 2, Pony Express 3, Iron Horse 4, Challenger 3, Lone Peak Tram, Powder Seeker 6, Headwaters 2, Lone Tree 4, Madison 8, Derringer 4, Jayhawk 3, One&Only Gondola, Shedhorn 4, Dakota 3.
+
+### FAQ
+
+**Is Big Sky open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 28 lifts read open, 0 on hold and 28 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Big Sky lift status updated?**
+Our server reads Big Sky's public lift status and this page refreshes from it about every 20 minutes. A Big Sky wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Big Sky?**
+Yes: priced by email, made to order in about 2 weeks. See the Big Sky lift map.
+
+**Is this the official Big Sky lift report?**
+No. It is read from Big Sky's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Big Sky.
+
+## Whistler Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/whistler/
+
+Whistler lift status, live: all 26 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+26 lifts: Whistler Village Gondola - Lower, Whistler Village Gondola - Upper, Creekside Gondola, Big Red Express, Emerald 6 Express, Garbanzo Express, Fitzsimmons 8 Express, Olympic Chair, Franz's Chair, Harmony 6 Express, Symphony Express, Peak Express, T-Bar, PEAK 2 PEAK Gondola, 7th Heaven Express, Showcase T-Bar, Glacier Express, Crystal Ridge Express, Jersey Cream Express, Catskinner Express, Excelerator Express, Magic Chair, Excalibur Gondola - Lower, Excalibur Gondola - Upper, Blackcomb Gondola - Lower, Blackcomb Gondola - Upper.
+
+### FAQ
+
+**Is Whistler open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 26 lifts read open, 0 on hold and 15 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Whistler lift status updated?**
+Our server reads Whistler's public lift status and this page refreshes from it about every 20 minutes. A Whistler wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Whistler?**
+Yes: priced by email, made to order in about 2 weeks. See the Whistler lift map.
+
+**Is this the official Whistler lift report?**
+No. It is read from Whistler's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Whistler.
+
+## Lake Louise Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/lake-louise/
+
+Lake Louise lift status, live: all 10 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+10 lifts: Grizzly Gondola, Glacier Express, Top of the World, Summit Chair, Paradise, Richardson's Ridge Express, Juniper Express, Ptarmigan, Pipestone Express Chair, Larch Express.
+
+### FAQ
+
+**Is Lake Louise open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 10 lifts read open, 0 on hold and 10 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Lake Louise lift status updated?**
+Our server reads Lake Louise's public lift status and this page refreshes from it about every 20 minutes. A Lake Louise wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Lake Louise?**
+Yes: priced by email, made to order in about 2 weeks. See the Lake Louise lift map.
+
+**Is this the official Lake Louise lift report?**
+No. It is read from Lake Louise's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Lake Louise.
+
+## Sunshine Village Lift Status, Live | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/sunshine-village/
+
+Sunshine Village lift status, live: all 10 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+10 lifts: Gondola, Goat's Eye Express Quad, Strawberry Express Quad, Wawa Fixed Grip Quad, Jackrabbit Fixed Grip Quad, Wolverine Express Quad, Standish Express Quad, Teepee Town Luxury Express Quad, Super Angel Luxury Express Six Pack, Great Divide Express Quad.
+
+### FAQ
+
+**Is Sunshine Village open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 6 of 10 lifts read open, 0 on hold and 4 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Sunshine Village lift status updated?**
+Our server reads Sunshine Village's public lift status and this page refreshes from it about every 20 minutes. A Sunshine Village wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Sunshine Village?**
+Yes: priced by email, made to order in about 2 weeks. See the Sunshine Village lift map.
+
+**Is this the official Sunshine Village lift report?**
+No. It is read from Sunshine Village's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Sunshine Village.
+
+## Bryce Resort Lift Status, Live: Every Lift | Live Wall Sign
+
+URL: https://livewallsign.com/lift-status/bryce-resort/
+
+Bryce Resort lift status, live: all 3 lifts lit green, blue or red with their current status, read from the resort's public lift report.
+
+3 lifts: Lift One, Lift Two, Lift 3.
+
+### FAQ
+
+**Is Bryce Resort open right now?**
+When this page was built (Dec 11, 12:46 AM PT), 0 of 3 lifts read open, 0 on hold and 3 closed. The lights above re-check every minute; the resort's own report is the authority.
+
+**How often is the Bryce Resort lift status updated?**
+Our server reads Bryce Resort's public lift status and this page refreshes from it about every 20 minutes. A Bryce Resort wall map reads it on its own every 60 seconds.
+
+**What do the colours mean?**
+Green: open. Dark blue: weather hold or expected. Red: closed or scheduled. White: no data yet.
+
+**Can I get a live lift map of Bryce Resort?**
+Yes: priced by email, made to order in about 2 weeks. See the Bryce Resort lift map.
+
+**Is this the official Bryce Resort lift report?**
+No. It is read from Bryce Resort's public data and may lag or differ. Live Wall Sign is not affiliated with or endorsed by Bryce Resort.
+
+## Gifts for Skiers: Their Mountain, Live | Live Wall Sign
+
+URL: https://livewallsign.com/gifts-for-skiers/
+
+A gift for skiers: a trail map of their mountain with an LED at every lift, lit by live lift status. 29 mountains, from $199. Made in California.
+
+From $199; Mammoth ships now, others about 2 weeks. Listed: Snowbird, Alta, Solitude, Steamboat, Winter Park, Arapahoe Basin, Mammoth, China Peak, Bear Valley.
+
+### FAQ
+
+**How much does a live lift map cost?**
+From $199 (black sign only) in our store, more with a stained wood backing. Store prices as of December 11, 2026.
+
+**How long does it take to arrive?**
+Mammoth ships now. Every other mountain is made to order: about 2 weeks, then shipping. Email us your date first.
+
+**Their mountain is not listed. Can you make it?**
+Probably. Tell us the mountain: we check that we can read its live lift status, then draw its board.
+
+**What does it need at home?**
+A wall, a power outlet and 2.4 GHz Wi-Fi. A 5 GHz-only network is not supported.
+
+**Does it need a season pass or an app?**
+No. It reads the resort's public lift status on its own; nothing to install on a phone.
+
+## How a Live Lift Map Works | Live Wall Sign
+
+URL: https://livewallsign.com/how-it-works/
+
+How a live lift map works: an LED at every lift, the resort's public lift status read every 60 seconds over Wi-Fi, four colours, updates over the air.
+
+Reads the resort's public lift status every 60 s over 2.4 GHz Wi-Fi; four colours; over-the-air updates.
+
+### FAQ
+
+**Does it need my phone?**
+Only once, to pick your Wi-Fi network. After that it runs on its own.
+
+**What if the Wi-Fi or the resort's report drops?**
+It keeps trying. A lift it cannot read shows white, so you can tell no data from closed.
+
+**Why is every lift red at night?**
+Because the lifts are closed. The map shows what the resort reports, around the clock.
+
+**How is the board made?**
+A black circuit board printed with the mountain in white: runs, contour lines and an LED at every lift, on an optional stained wood backing.
+
+## Live Lift Map vs Resort App: Which to Use | Live Wall Sign
+
+URL: https://livewallsign.com/compare/lift-map-vs-resort-app/
+
+A live lift map vs the resort app: every lift at a glance on your wall, updated every 60 seconds, against the app's full detail. When each one wins.
+
+Shows: live lift map: Every lift on the mountain at once, as a light; Resort app: Lifts, trails, grooming, weather, tickets and more.
+
+How you check: live lift map: Look at the wall; Resort app: Unlock your phone, open the app, find the lift page.
+
+Updates: live lift map: On its own, every 60 seconds, all day; Resort app: When you open it and refresh.
+
+Detail: live lift map: Open, hold, closed or no data, per lift; Resort app: Full detail, often with times and notes.
+
+Cost: live lift map: From $199, once; Resort app: Free.
+
+Lives: live lift map: On your wall, as the map of your mountain; Resort app: On your phone.
+
+Both. Keep the app for the detail and the ticket; let the map answer the morning question, what is running, before anyone picks up a phone.
+
+### FAQ
+
+**Does the map replace the resort app?**
+No. It shows lift status at a glance; the app has trails, grooming, weather and tickets.
+
+**Is the map's status the same as the app's?**
+It reads the resort's same public lift status. Small delays are possible; the resort's own report is the authority.
+
+**Do I need the app for the map to work?**
+No. The map reads the status on its own over your Wi-Fi.
+
+**Which mountains does the map cover?**
+29 so far. See every one on the lift maps page.
+
+## Live Lift Map vs Ski Webcam | Live Wall Sign
+
+URL: https://livewallsign.com/compare/lift-map-vs-webcam/
+
+A live lift map vs a ski resort webcam: every lift's status at a glance, day or night, against the camera's view of the snow. When each one wins.
+
+Shows: live lift map: Every lift's status, the whole mountain; Webcam: One view: snow, weather, crowds.
+
+Tells you a lift is running: live lift map: Yes, per lift; Webcam: Only if the camera points at it, and you can tell.
+
+At night or in a storm: live lift map: Still shows each lift's status; Webcam: Dark or whited out.
+
+How you check: live lift map: Look at the wall; Webcam: Open a browser or app, pick a camera.
+
+Updates: live lift map: Every 60 seconds; Webcam: Every few seconds to minutes, by camera.
+
+Both, again. Use the webcam to see the snow and the line; use the map to know which lifts are turning before you look.
+
+### FAQ
+
+**Can a webcam tell me which lifts are open?**
+Rarely: a camera shows one spot, and a stopped chair looks like a running one from far away.
+
+**Does the map show snow or weather?**
+No. It shows lift status only: open, hold, closed or no data.
+
+**How live is the map?**
+It reads the resort's public lift status every 60 seconds over your Wi-Fi.
+
+**Where do I see it working?**
+Every mountain's live status is on our live lift status page.
+
 ## San Diego COASTER Live Train Map | Live Wall Sign
 
 URL: https://livewallsign.com/train-maps/coaster/
@@ -752,7 +1746,7 @@ Where every COASTER train is right now, on 34 LEDs along the line through 8 stat
 Colour. Red is northbound toward Oceanside; Green is southbound toward San Diego.
 
 **How much is it?**
-From $159 in our store, as of December 10, 2026: Core PCB Edition $159; Stained Wood Backboard Edition $215; Engraved Wood Map Edition $263; Cutout Title Wood Map Edition $263.
+From $159 in our store, as of December 11, 2026: Core PCB Edition $159; Stained Wood Backboard Edition $215; Engraved Wood Map Edition $263; Cutout Title Wood Map Edition $263.
 
 **How often does it update?**
 Every 30 seconds, over 2.4 GHz Wi-Fi. A 5 GHz-only network is not supported.
@@ -765,4 +1759,4 @@ No. It is independently made by Encinitas 3D and is not affiliated with, sponsor
 
 ---
 
-Live Wall Sign maps are independently designed and made by Encinitas 3D and are not affiliated with or endorsed by Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Steamboat, Winter Park, Arapahoe Basin, Vail, Breckenridge, Keystone, Snowmass, Mammoth, China Peak, Bear Valley, Mountain High, Palisades Tahoe, Big Sky, Whistler, Lake Louise, Sunshine Village and Bryce Resort, North County Transit District or COASTER, or any other resort or transit agency. Live status comes from each operator's own public data, which we cannot guarantee.
+Live Wall Sign maps are independently designed and made by Encinitas 3D and are not affiliated with or endorsed by Snowbird, Alta, Brighton, Solitude, Little Cottonwood, Big Cottonwood, Cottonwood Canyons, Park City, Steamboat, Winter Park, Arapahoe Basin, Vail, Breckenridge, Keystone, Snowmass, Copper Mountain, Mammoth, China Peak, Bear Valley, Mountain High, Palisades Tahoe, Big Sky, Jackson Hole, Whistler, Lake Louise, Sunshine Village, Bryce Resort, Sugarloaf and Stratton, North County Transit District or COASTER, or any other resort or transit agency. Live status comes from each operator's own public data, which we cannot guarantee.

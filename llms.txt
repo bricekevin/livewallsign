@@ -85,6 +85,7 @@ Lift colours: green open, dark blue hold (weather hold or expected), red closed,
 - [How it works](https://livewallsign.com/how-it-works/): How a live lift map works: an LED at every lift, the resort's public lift status read every 60 seconds over Wi-Fi, four colours, updates over the air.
 - [Live lift map vs the resort app](https://livewallsign.com/compare/lift-map-vs-resort-app/): A live lift map vs the resort app: every lift at a glance on your wall, updated every 60 seconds, against the app's full detail. When each one wins.
 - [Live lift map vs a webcam](https://livewallsign.com/compare/lift-map-vs-webcam/): A live lift map vs a ski resort webcam: every lift's status at a glance, day or night, against the camera's view of the snow. When each one wins.
+- [Try your mountain](https://livewallsign.com/try-your-mountain/): Type any ski resort in the world and see a sample live lift map: its lifts and runs from OpenStreetMap, an LED glowing at every lift.
 
 ## Optional
 

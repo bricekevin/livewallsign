@@ -1073,7 +1073,7 @@ Snowbird lift status, live: all 11 lifts lit green, blue or red with their curre
 ### FAQ
 
 **Is Snowbird open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 11 lifts read open, 6 on hold and 5 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 11 lifts read open, 6 on hold and 5 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Snowbird lift status updated?**
 Our server reads Snowbird's public lift status and this page refreshes from it about every 20 minutes. A Snowbird wall map reads it on its own every 60 seconds.
@@ -1098,7 +1098,7 @@ Alta lift status, live: all 5 lifts lit green, blue or red with their current st
 ### FAQ
 
 **Is Alta open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 5 lifts read open, 0 on hold and 5 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 5 lifts read open, 0 on hold and 5 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Alta lift status updated?**
 Our server reads Alta's public lift status and this page refreshes from it about every 20 minutes. A Alta wall map reads it on its own every 60 seconds.
@@ -1123,7 +1123,7 @@ Brighton lift status, live: all 6 lifts lit green, blue or red with their curren
 ### FAQ
 
 **Is Brighton open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 6 lifts read open, 0 on hold and 6 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 6 lifts read open, 0 on hold and 6 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Brighton lift status updated?**
 Our server reads Brighton's public lift status and this page refreshes from it about every 20 minutes. A Brighton wall map reads it on its own every 60 seconds.
@@ -1148,7 +1148,7 @@ Solitude lift status, live: all 8 lifts lit green, blue or red with their curren
 ### FAQ
 
 **Is Solitude open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 8 lifts read open, 0 on hold and 8 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 8 lifts read open, 0 on hold and 8 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Solitude lift status updated?**
 Our server reads Solitude's public lift status and this page refreshes from it about every 20 minutes. A Solitude wall map reads it on its own every 60 seconds.
@@ -1173,7 +1173,7 @@ Little Cottonwood lift status, live: all 16 lifts lit green, blue or red with th
 ### FAQ
 
 **Is Little Cottonwood open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 16 lifts read open, 6 on hold and 10 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 16 lifts read open, 6 on hold and 10 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Little Cottonwood lift status updated?**
 Our server reads Little Cottonwood's public lift status and this page refreshes from it about every 20 minutes. A Little Cottonwood wall map reads it on its own every 60 seconds.
@@ -1198,7 +1198,7 @@ Big Cottonwood lift status, live: all 14 lifts lit green, blue or red with their
 ### FAQ
 
 **Is Big Cottonwood open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 14 lifts read open, 0 on hold and 14 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 14 lifts read open, 0 on hold and 14 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Big Cottonwood lift status updated?**
 Our server reads Big Cottonwood's public lift status and this page refreshes from it about every 20 minutes. A Big Cottonwood wall map reads it on its own every 60 seconds.
@@ -1223,7 +1223,7 @@ Cottonwood Canyons lift status, live: all 30 lifts lit green, blue or red with t
 ### FAQ
 
 **Is Cottonwood Canyons open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 30 lifts read open, 6 on hold and 24 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 30 lifts read open, 6 on hold and 24 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Cottonwood Canyons lift status updated?**
 Our server reads Cottonwood Canyons's public lift status and this page refreshes from it about every 20 minutes. A Cottonwood Canyons wall map reads it on its own every 60 seconds.
@@ -1248,7 +1248,7 @@ Steamboat lift status, live: all 18 lifts lit green, blue or red with their curr
 ### FAQ
 
 **Is Steamboat open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 18 lifts read open, 0 on hold and 18 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 18 lifts read open, 0 on hold and 18 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Steamboat lift status updated?**
 Our server reads Steamboat's public lift status and this page refreshes from it about every 20 minutes. A Steamboat wall map reads it on its own every 60 seconds.
@@ -1273,7 +1273,7 @@ Winter Park lift status, live: all 20 lifts lit green, blue or red with their cu
 ### FAQ
 
 **Is Winter Park open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 20 lifts read open, 0 on hold and 20 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 20 lifts read open, 0 on hold and 20 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Winter Park lift status updated?**
 Our server reads Winter Park's public lift status and this page refreshes from it about every 20 minutes. A Winter Park wall map reads it on its own every 60 seconds.
@@ -1298,7 +1298,7 @@ Arapahoe Basin lift status, live: all 6 lifts lit green, blue or red with their 
 ### FAQ
 
 **Is Arapahoe Basin open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 6 lifts read open, 0 on hold and 6 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 6 lifts read open, 0 on hold and 6 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Arapahoe Basin lift status updated?**
 Our server reads Arapahoe Basin's public lift status and this page refreshes from it about every 20 minutes. A Arapahoe Basin wall map reads it on its own every 60 seconds.
@@ -1323,7 +1323,7 @@ Vail lift status, live: all 25 lifts lit green, blue or red with their current s
 ### FAQ
 
 **Is Vail open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 25 lifts read open, 0 on hold and 25 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 25 lifts read open, 0 on hold and 25 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Vail lift status updated?**
 Our server reads Vail's public lift status and this page refreshes from it about every 20 minutes. A Vail wall map reads it on its own every 60 seconds.
@@ -1348,7 +1348,7 @@ Breckenridge lift status, live: all 21 lifts lit green, blue or red with their c
 ### FAQ
 
 **Is Breckenridge open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 21 lifts read open, 0 on hold and 21 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 21 lifts read open, 0 on hold and 21 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Breckenridge lift status updated?**
 Our server reads Breckenridge's public lift status and this page refreshes from it about every 20 minutes. A Breckenridge wall map reads it on its own every 60 seconds.
@@ -1373,7 +1373,7 @@ Keystone lift status, live: all 13 lifts lit green, blue or red with their curre
 ### FAQ
 
 **Is Keystone open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 13 lifts read open, 0 on hold and 13 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 13 lifts read open, 0 on hold and 13 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Keystone lift status updated?**
 Our server reads Keystone's public lift status and this page refreshes from it about every 20 minutes. A Keystone wall map reads it on its own every 60 seconds.
@@ -1398,7 +1398,7 @@ Snowmass lift status, live: all 15 lifts lit green, blue or red with their curre
 ### FAQ
 
 **Is Snowmass open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 4 of 15 lifts read open, 0 on hold and 11 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 4 of 15 lifts read open, 0 on hold and 11 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Snowmass lift status updated?**
 Our server reads Snowmass's public lift status and this page refreshes from it about every 20 minutes. A Snowmass wall map reads it on its own every 60 seconds.
@@ -1423,7 +1423,7 @@ China Peak lift status, live: all 6 lifts lit green, blue or red with their curr
 ### FAQ
 
 **Is China Peak open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 4 of 6 lifts read open, 0 on hold and 2 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 4 of 6 lifts read open, 0 on hold and 2 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the China Peak lift status updated?**
 Our server reads China Peak's public lift status and this page refreshes from it about every 20 minutes. A China Peak wall map reads it on its own every 60 seconds.
@@ -1448,7 +1448,7 @@ Bear Valley lift status, live: all 7 lifts lit green, blue or red with their cur
 ### FAQ
 
 **Is Bear Valley open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 7 lifts read open, 0 on hold and 7 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 7 lifts read open, 0 on hold and 7 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Bear Valley lift status updated?**
 Our server reads Bear Valley's public lift status and this page refreshes from it about every 20 minutes. A Bear Valley wall map reads it on its own every 60 seconds.
@@ -1473,7 +1473,7 @@ Palisades Tahoe lift status, live: all 36 lifts lit green, blue or red with thei
 ### FAQ
 
 **Is Palisades Tahoe open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 36 lifts read open, 2 on hold and 34 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 36 lifts read open, 2 on hold and 34 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Palisades Tahoe lift status updated?**
 Our server reads Palisades Tahoe's public lift status and this page refreshes from it about every 20 minutes. A Palisades Tahoe wall map reads it on its own every 60 seconds.
@@ -1498,7 +1498,7 @@ Big Sky lift status, live: all 28 lifts lit green, blue or red with their curren
 ### FAQ
 
 **Is Big Sky open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 28 lifts read open, 0 on hold and 28 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 28 lifts read open, 0 on hold and 28 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Big Sky lift status updated?**
 Our server reads Big Sky's public lift status and this page refreshes from it about every 20 minutes. A Big Sky wall map reads it on its own every 60 seconds.
@@ -1523,7 +1523,7 @@ Whistler lift status, live: all 26 lifts lit green, blue or red with their curre
 ### FAQ
 
 **Is Whistler open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 26 lifts read open, 0 on hold and 15 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 26 lifts read open, 0 on hold and 15 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Whistler lift status updated?**
 Our server reads Whistler's public lift status and this page refreshes from it about every 20 minutes. A Whistler wall map reads it on its own every 60 seconds.
@@ -1548,7 +1548,7 @@ Lake Louise lift status, live: all 10 lifts lit green, blue or red with their cu
 ### FAQ
 
 **Is Lake Louise open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 10 lifts read open, 0 on hold and 10 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 10 lifts read open, 0 on hold and 10 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Lake Louise lift status updated?**
 Our server reads Lake Louise's public lift status and this page refreshes from it about every 20 minutes. A Lake Louise wall map reads it on its own every 60 seconds.
@@ -1573,7 +1573,7 @@ Sunshine Village lift status, live: all 10 lifts lit green, blue or red with the
 ### FAQ
 
 **Is Sunshine Village open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 6 of 10 lifts read open, 0 on hold and 4 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 6 of 10 lifts read open, 0 on hold and 4 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Sunshine Village lift status updated?**
 Our server reads Sunshine Village's public lift status and this page refreshes from it about every 20 minutes. A Sunshine Village wall map reads it on its own every 60 seconds.
@@ -1598,7 +1598,7 @@ Bryce Resort lift status, live: all 3 lifts lit green, blue or red with their cu
 ### FAQ
 
 **Is Bryce Resort open right now?**
-When this page was built (Dec 11, 12:46 AM PT), 0 of 3 lifts read open, 0 on hold and 3 closed. The lights above re-check every minute; the resort's own report is the authority.
+When this page was built (Dec 11, 1:05 AM PT), 0 of 3 lifts read open, 0 on hold and 3 closed. The lights above re-check every minute; the resort's own report is the authority.
 
 **How often is the Bryce Resort lift status updated?**
 Our server reads Bryce Resort's public lift status and this page refreshes from it about every 20 minutes. A Bryce Resort wall map reads it on its own every 60 seconds.
@@ -1756,6 +1756,31 @@ Plug it in, join the map's own Wi-Fi from your phone, pick your home network and
 
 **Is this an official COASTER product?**
 No. It is independently made by Encinitas 3D and is not affiliated with, sponsored by, or endorsed by North County Transit District or COASTER.
+
+## Try Any Mountain as a Live Lift Map | Live Wall Sign
+
+URL: https://livewallsign.com/try-your-mountain/
+
+Type any ski resort in the world and see a sample live lift map: its lifts and runs from OpenStreetMap, an LED glowing at every lift.
+
+Draws a sample board of any ski resort in the browser from OpenStreetMap (lifts and downhill runs), uphill up, with sample LED colours; ends in a Request this mountain email.
+
+### FAQ
+
+**Are these the live lift statuses?**
+No. The sample shows made-up colours. A board we make reads the resort's real lift status over your Wi-Fi all day.
+
+**Can you make a board of my mountain?**
+Probably. Press Request this mountain: we check that we can read its live lift status, then draw its board. You hear back by email before anything is charged.
+
+**A lift is missing or misnamed. Will the board be wrong too?**
+No. The sample is drawn straight from OpenStreetMap, which volunteers keep. For a real board we check every lift against the resort's own map and status feed.
+
+**Why are the lights at the top of each lift?**
+It keeps the sample readable. On a real board we place each LED where it reads best on that mountain, usually along the lift line.
+
+**Is my search sent to you?**
+No. The search goes from your browser to OpenStreetMap. We hear about your mountain only if you email us.
 
 ---
 

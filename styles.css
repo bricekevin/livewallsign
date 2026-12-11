@@ -111,6 +111,42 @@ h3{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
 .tile .dots{margin:6px 0 2px}.tile .dots i{width:8px;height:8px;box-shadow:none}
 .related-dark{margin-top:22px}.related-dark a{background:transparent;color:#fff;border-color:rgba(255,255,255,.25)}.related-dark a:hover{border-color:#fff}
 
+/* try any mountain: a sample board drawn in the browser from OpenStreetMap */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.try-form{display:flex;gap:10px;margin:26px 0 0;max-width:34em}
+.try-form input{flex:1;min-width:0;font:inherit;font-size:17px;color:#fff;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.28);border-radius:999px;padding:12px 20px}
+.try-form input::placeholder{color:#8d98a8}
+.try-form input:focus{outline:none;border-color:var(--g-open)}
+.try-eg{margin:14px 0 0;font-size:14px;color:#8d98a8;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.try-eg button,.try-alt button,.try-tools button{font:inherit;font-size:14px;color:#dfe5ee;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 12px;cursor:pointer}
+.try-eg button:hover,.try-alt button:hover,.try-tools button:hover{border-color:#fff;color:#fff}
+.try-msg{margin:16px 0 0;min-height:1.6em;color:var(--ice);font-size:15px}
+.try-err{color:#ffb3b3}
+.try-alt{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.try-alt:empty{display:none}
+.try-alt-head{color:#8d98a8;align-self:center;margin-right:2px}
+.try-alt button{font-size:13px;padding:4px 10px;max-width:100%;text-align:left}
+.try-alt button[aria-pressed=true]{border-color:var(--g-open);color:#fff}
+.try-alt button:disabled{opacity:.45;cursor:progress}
+.try-stats{margin:14px 0 0;color:var(--ice)}.try-stats b{color:#fff;font-size:22px}
+.try-ours{margin:8px 0 0;color:var(--ice)}.try-ours a{color:var(--g-open)}
+.try-shot{width:100%;display:flex;flex-direction:column;align-items:center;gap:10px}
+.try-board{position:relative;width:100%;max-width:720px;min-height:320px;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(120% 90% at 50% 30%,#15191f,#06080a);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(0,0,0,.85)}
+.try-board svg{display:block;width:100%;height:auto;max-height:min(720px,76svh)}
+.try-board.try-busy{opacity:.55;transition:opacity .4s}
+.try-runs path,.try-liftlines path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.try-runs path{stroke:rgba(236,240,246,.42)}
+.try-liftlines path{stroke:#f4f6fa}
+.tled{fill:var(--c);filter:drop-shadow(0 0 2px var(--c)) drop-shadow(0 0 7px var(--c));animation:breathe 3.6s calc(var(--i,0) * 170ms) infinite ease-in-out}
+.try-name{position:absolute;left:18px;top:12px;margin:0;line-height:1.2;font-weight:800;font-size:22px;letter-spacing:-.02em;color:#fff;max-width:calc(100% - 36px)}
+.try-board .sample{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);line-height:1.2;font-size:12px;color:#fff;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.try-empty{margin:0;padding:40px 20px;text-align:center;color:#fff;font-weight:800;font-size:28px;line-height:1.3}.try-empty span{font-weight:500;font-size:15px;color:#8d98a8}
+.try-tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;font-size:12.5px;color:#8d98a8;align-items:center}
+.try-tools a{color:#a9b4c4}
+.try-list{max-width:none}
+.try-cta{display:flex;flex-wrap:wrap;gap:12px}.try-cta[hidden]{display:none}
+
 /* lift-by-lift table */
 .status-table td{font-weight:650}
 .status-table .dot{background:var(--c);box-shadow:0 0 8px 1px color-mix(in srgb,var(--c) 70%,transparent)}
@@ -203,4 +239,5 @@ h3{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
   .foot-grid{grid-template-columns:1fr}
 }
 @media (max-width:480px){.wall{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.led,.panel-leds .led,.pulse{animation:none}.slide{transition:none}}
+@media (max-width:820px){.try-form{flex-direction:column}.try-form .btn{width:100%}.hero-try .hero-shot{order:2}.try-name{font-size:18px}}
+@media (prefers-reduced-motion:reduce){.led,.panel-leds .led,.pulse,.tled{animation:none}.slide{transition:none}}

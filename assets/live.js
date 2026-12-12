@@ -61,6 +61,9 @@
       .catch(function (e) { console.warn('live status: keeping the lights this page was built with', e); });
   }
 
+  // Each board holds HOLD ms, fades out, the globe (globe.js) turns to the next mountain
+  // on "stage:change", and the next board fades in GAP ms later.
+  var HOLD = 10000, GAP = 1500;
   function rotate() {
     var stages = document.querySelectorAll('.stage');
     for (var s = 0; s < stages.length; s++) {
@@ -70,10 +73,12 @@
         var on = 0;
         setInterval(function () {
           if (document.hidden) return;
-          slides[on].classList.remove('on');
+          var from = on;
+          slides[from].classList.remove('on');
           on = (on + 1) % slides.length;
-          slides[on].classList.add('on');
-        }, 6500);
+          st.dispatchEvent(new CustomEvent('stage:change', { detail: { from: from, to: on } }));
+          setTimeout(function () { slides[on].classList.add('on'); }, GAP);
+        }, HOLD + GAP);
       })(stages[s]);
     }
   }

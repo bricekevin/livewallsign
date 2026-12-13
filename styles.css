@@ -46,9 +46,13 @@ h3{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
 .globe{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;
   -webkit-mask-image:linear-gradient(90deg,#000 0,#000 38%,rgba(0,0,0,.35) 58%,transparent 78%);
   mask-image:linear-gradient(90deg,#000 0,#000 38%,rgba(0,0,0,.35) 58%,transparent 78%)}
+/* a wide window: the topo fills the hero edge to edge, softened only at its top and bottom */
+.globe.globe-full{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 9%,#000 86%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0,#000 9%,#000 86%,transparent 100%)}
 .hero-full{min-height:calc(100svh - 62px);display:flex;align-items:center}
 .hero-full>.wrap{width:100%}
 .hero .wrap{max-width:1320px;position:relative}
+@media (min-width:1600px){.hero .wrap{max-width:1560px}.hero .board img{max-height:min(860px,80svh)}}
 .hero-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:48px;align-items:center}
 .hero h1{color:#fff}
 .hero .eyebrow{color:var(--g-open)}

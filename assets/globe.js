@@ -3,15 +3,17 @@
  * mountain's map file in data-geo (assets/geo/<slug>.json, site/tools/geo_data.py);
  * when live.js moves the stage it fires "stage:change" and the globe zooms out,
  * turns, and settles on the next mountain, whose contours, runs and lifts fade in.
- * The mountain sits left of the board (behind it on a phone); a CSS mask fades the
- * whole canvas out toward the board. Draws only while it moves. No dependencies. */
+ * On a wide window (FULL px and up) the mountain's whole topo box fills the hero edge
+ * to edge, behind the copy and the board; between that and a phone it sits in the
+ * clear space under the copy; on a phone it frames the board. Draws only while it
+ * moves. No dependencies. */
 (function () {
   var stage = document.querySelector('.stage[data-globe]');
   var hero = stage && stage.closest('.hero');
   if (!hero || !window.requestAnimationFrame || !document.createElement('canvas').getContext) return;
   var root = document.documentElement.getAttribute('data-root') || '/';
   var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var RAD = Math.PI / 180, FLY = 4200;
+  var RAD = Math.PI / 180, FLY = 4200, FULL = 1100;
 
   var canvas = document.createElement('canvas');
   canvas.className = 'globe';
@@ -47,9 +49,11 @@
     if (!url) return Promise.resolve(null);
     if (geos[url]) return geos[url];
     geos[url] = load(root + url).then(function (g) {
-      var c = g.center;
+      var c = g.center, t = g.bbox || [c[0], c[1], c[0], c[1]];
       var m = {
         name: g.name, lon: c[0], lat: c[1], bbox: g.bbox,
+        // the whole topo box: a wide window fills the hero with it
+        topo: { lon: (t[0] + t[2]) / 2, lat: (t[1] + t[3]) / 2, bbox: t },
         contours: decode(g.contours, g.unit, c[0], c[1]),
         runs: decode(g.runs, g.unit, c[0], c[1]),
         lifts: decode(g.lifts, g.unit, c[0], c[1]),
@@ -71,14 +75,24 @@
   // L: the mountain's centre and the square it fills. On a desktop it sits in the clear
   // space under the copy (the CSS lifts the copy to the top of the hero). On a phone it
   // sits behind the board.
-  var L = { x: 0, y: 0, size: 0 };
+  var L = { x: 0, y: 0, size: 0, full: false, copy: null };
   function layout() {
     var copy = hero.querySelector('.hero-copy');
     var h = hero.getBoundingClientRect();
+    var wide = W >= FULL && !!copy;
+    canvas.classList.toggle('globe-full', wide);
+    if (wide) {
+      // a wide window: the topo fills the whole hero, centred on it; the copy column is
+      // remembered so the lines can step back behind the words
+      var cr = copy.getBoundingClientRect();
+      L = { x: W / 2, y: H / 2, size: Math.max(W, H), full: true,
+        copy: { l: cr.left - h.left, r: cr.right - h.left, b: cr.bottom - h.top } };
+      return;
+    }
     if (W < 820 || !copy) {
       // a phone: centred on the board and wider than it, so the mountain frames it
       var b = stage.getBoundingClientRect();
-      L = { x: W * 0.5, y: b.height ? b.top - h.top + b.height * 0.42 : H * 0.3, size: W * 1.05 };
+      L = { x: W * 0.5, y: b.height ? b.top - h.top + b.height * 0.42 : H * 0.3, size: W * 1.05, full: false, copy: null };
       return;
     }
     var c = copy.getBoundingClientRect();
@@ -87,13 +101,21 @@
     var top = c.bottom - h.top + 20, free = bottom - top - 44;
     // never smaller than 220 px: on a page with long copy it runs on below the fold rather than under the words
     var size = Math.min(Math.max(free, 220), c.width * 0.95);
-    L = { x: c.left - h.left + c.width * 0.42, y: top + size / 2, size: size };
+    L = { x: c.left - h.left + c.width * 0.42, y: top + size / 2, size: size, full: false, copy: null };
   }
+  // where the view centres on a mountain: its whole topo box when it fills the window, else its skiing
+  function aim(g) { return L.full && !g.empty ? g.topo : g; }
   function focus() { return L; }
   function zGlobe() { return Math.log(Math.min(W, H) * (W < 820 ? 0.55 : 0.46)); }
   function zMountain(g) {
     // no map of it yet (open to order, not drawn): hold on its region (~1400 km) with its marker
     if (g.empty) return Math.log(Math.min(W, H) / 0.22);
+    if (L.full) {
+      // cover the hero with the topo box, a touch over so its square edge stays off screen
+      var t = g.topo.bbox, cx = Math.cos(g.topo.lat * RAD);
+      var sx = Math.max((t[2] - t[0]) * cx * RAD, 1e-4), sy = Math.max((t[3] - t[1]) * RAD, 1e-4);
+      return Math.log(Math.max(W / sx, H / sy) * 1.06);
+    }
     // fit the mountain's box into its square
     var b = g.bbox, span = Math.max((b[2] - b[0]) * Math.cos(g.lat * RAD), b[3] - b[1]) * RAD;
     return Math.log(L.size * 0.8 / Math.max(span, 1e-4));
@@ -105,7 +127,7 @@
     W = r.width; H = r.height;
     canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
     layout();
-    if (view.geo && !anim) view.z = zMountain(view.geo);
+    if (view.geo && !anim) { var a = aim(view.geo); view.lon = a.lon; view.lat = a.lat; view.z = zMountain(view.geo); }
     else if (!view.geo && !anim) view.z = zGlobe();
     draw();
   }
@@ -178,16 +200,27 @@
       var ma = view.a * Math.max(0, Math.min(1, (view.z - zMountain(g) + 2.4) / 2.0));
       if (ma > 0.01) {
         ctx.lineWidth = 1;
-        path(g.contours, 2); ctx.strokeStyle = ink(0.16 * ma); ctx.stroke();
-        path(g.runs, 2); ctx.strokeStyle = ink(0.3 * ma); ctx.stroke();
+        // filling the window the topo leads and the runs and lifts step back a little
+        path(g.contours, 2); ctx.strokeStyle = ink((L.full ? 0.28 : 0.16) * ma); ctx.stroke();
+        path(g.runs, 2); ctx.strokeStyle = ink((L.full ? 0.2 : 0.3) * ma); ctx.stroke();
         ctx.lineWidth = 1.5;
-        path(g.lifts, 2); ctx.strokeStyle = ink(0.68 * ma); ctx.stroke();
-        // a soft round edge instead of the topo box's square one (it widens away as the zoom leaves)
-        var out = L.size * (0.85 + (1 - ma) * 4);
-        var fade = ctx.createRadialGradient(P.fx, P.fy, L.size * 0.4, P.fx, P.fy, out);
+        path(g.lifts, 2); ctx.strokeStyle = ink((L.full ? 0.42 : 0.68) * ma); ctx.stroke();
+        // a soft round edge instead of the topo box's square one (it widens away as the zoom leaves);
+        // filling the window it sits past the corners, so the topo reaches every edge
+        var half = L.full ? Math.hypot(W, H) / 2 : L.size;
+        var out = half * ((L.full ? 1.35 : 0.85) + (1 - ma) * 4);
+        var fade = ctx.createRadialGradient(P.fx, P.fy, half * (L.full ? 1.05 : 0.4), P.fx, P.fy, out);
         fade.addColorStop(0, '#000'); fade.addColorStop(1, 'rgba(0,0,0,0)');
         ctx.globalCompositeOperation = 'destination-in';
         ctx.fillStyle = fade; ctx.fillRect(0, 0, W, H);
+        if (L.full && L.copy) {
+          // the lines step back behind the copy so the words stay easy to read
+          var k = L.copy, s = ctx.createLinearGradient(k.l - 80, 0, k.r + 120, 0);
+          s.addColorStop(0, 'rgba(0,0,0,0)'); s.addColorStop(0.15, 'rgba(0,0,0,.6)');
+          s.addColorStop(0.8, 'rgba(0,0,0,.6)'); s.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.globalCompositeOperation = 'destination-out';
+          ctx.fillStyle = s; ctx.fillRect(k.l - 80, 0, k.r - k.l + 200, Math.min(H, k.b + 40));
+        }
         ctx.globalCompositeOperation = 'source-over';
       }
       label(g, view.a);
@@ -219,6 +252,8 @@
     var x = P.fx, y = Math.min(P.fy + L.size / 2 + 18, H - 30);
     if (W < 820) return;  // on a phone the board covers the mountain; the slide caption names it
     ctx.textAlign = 'center';
+    // filling the window: under the copy, at the foot of the hero
+    if (L.full && L.copy) { x = L.copy.l; y = Math.min(Math.max(L.copy.b + 52, H * 0.86 - 30), H - 30); ctx.textAlign = 'left'; }
     ctx.font = '600 11px ui-monospace,SFMono-Regular,Menlo,monospace';
     ctx.fillStyle = ink(0.7 * a);
     ctx.fillText(t.split('').join(' '), x, y);
@@ -251,9 +286,9 @@
   function flyTo(g) {
     if (!g) return;
     var from = { lon: view.lon, lat: view.lat, z: view.z, geo: view.geo, a: view.a };
-    var z1 = zMountain(g), zg = zGlobe(), arc = slerp(from, g);
+    var z1 = zMountain(g), zg = zGlobe(), to = aim(g), arc = slerp(from, to);
     if (still || !W) {
-      view.lon = g.lon; view.lat = g.lat; view.z = z1; view.geo = g; view.a = 1; view.mark = g; view.mk = 1; draw();
+      view.lon = to.lon; view.lat = to.lat; view.z = z1; view.geo = g; view.a = 1; view.mark = g; view.mk = 1; draw();
       return;
     }
     // how far out to pull: the whole globe for a long hop, a region for a neighbour

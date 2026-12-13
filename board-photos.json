@@ -1,0 +1,67 @@
+{
+ "alta": {
+  "layout_version": 13,
+  "render_sha256": "226d603d5a3e30dd5369285b48518f6e906f412fa4b461de063ca76a50e7875f",
+  "leds": 5
+ },
+ "arapahoe-basin": {
+  "layout_version": 9,
+  "render_sha256": "271fa22929e758300d1fa165086533a671e3a0baac5b1c9ead816663cb5d4739",
+  "leds": 6
+ },
+ "bear-valley": {
+  "layout_version": 9,
+  "render_sha256": "fa520fdde47a7ec4cefdc5fb3fe991fdd67adef4f4acf83afaab8c93cfea7e32",
+  "leds": 7
+ },
+ "big-cottonwood": {
+  "layout_version": 15,
+  "render_sha256": "5d5ecf7b118a2a521a0863273a199b0cb42983fbd02554627986ce8d68fbce65",
+  "leds": 14
+ },
+ "brighton": {
+  "layout_version": 15,
+  "render_sha256": "b87d6eb0f82c5918f40b155832bc1d6e53b488c98ff4dcaba09d047c8b5c140b",
+  "leds": 6
+ },
+ "china-peak": {
+  "layout_version": 9,
+  "render_sha256": "4b5c736e1fbebca33309e81237150412d3d5e768177e42becb4be41388eac4f0",
+  "leds": 6
+ },
+ "cottonwood-canyons": {
+  "layout_version": 12,
+  "render_sha256": "cb8c14a1f10608ffcf31cf7b68f31325b11166048c545f722f9728cfd2abbf66",
+  "leds": 30
+ },
+ "little-cottonwood": {
+  "layout_version": 16,
+  "render_sha256": "441f5518aa3c9bd2f0ea60256b80ab830d2985d43822fe182d317f6ef6bd186b",
+  "leds": 16
+ },
+ "mountain-high": {
+  "layout_version": 8,
+  "render_sha256": "9fafaf6b658cf31b7ce36d374f16477f524bd5dc35d89bca82c51116ee37d2a9",
+  "leds": 10
+ },
+ "snowbird": {
+  "layout_version": 16,
+  "render_sha256": "639d223cee28d7555832ed82d10a7d30b2a33258b23a13e3959f1cd513f00b5a",
+  "leds": 11
+ },
+ "solitude": {
+  "layout_version": 17,
+  "render_sha256": "23df5559351d1f799b2867efacc9030d9bc441eb7c3b275e4b3944f30ea73368",
+  "leds": 8
+ },
+ "steamboat": {
+  "layout_version": 20,
+  "render_sha256": "2e091946de2c020bbba11e197a41ef2cb49cdce9ccbc8334ecb277e0da501767",
+  "leds": 18
+ },
+ "winter-park": {
+  "layout_version": 12,
+  "render_sha256": "19e59ca6afa13d7527ca926167886ce6e848e8cad380a3b9aad2df4dab19defd",
+  "leds": 20
+ }
+}

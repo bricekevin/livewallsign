@@ -48,29 +48,55 @@
     if (geos[url]) return geos[url];
     geos[url] = load(root + url).then(function (g) {
       var c = g.center;
-      return {
+      var m = {
         name: g.name, lon: c[0], lat: c[1], bbox: g.bbox,
         contours: decode(g.contours, g.unit, c[0], c[1]),
         runs: decode(g.runs, g.unit, c[0], c[1]),
         lifts: decode(g.lifts, g.unit, c[0], c[1]),
         empty: !g.lifts.length && !g.runs.length && !g.contours.length
       };
+      // frame the skiing (lifts + runs), not the wider topo box: the contours fill in around it
+      var x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, ls = m.lifts.concat(m.runs);
+      for (var i = 0; i < ls.length; i++) for (var j = 0; j < ls[i].length; j += 2) {
+        var x = ls[i][j] / RAD, y = ls[i][j + 1] / RAD;
+        if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
+      }
+      if (ls.length) { m.bbox = [x0, y0, x1, y1]; m.lon = (x0 + x1) / 2; m.lat = (y0 + y1) / 2; }
+      return m;
     });
     return geos[url];
   }
 
   // ---- layout: where the mountain sits, and how big the globe is at each end of a flight
-  function focus() {
-    var narrow = W < 820;
-    return narrow ? { x: W * 0.5, y: H * 0.3 } : { x: W * 0.3, y: H * 0.5 };
+  // L: the mountain's centre and the square it fills. On a desktop it sits in the clear
+  // space under the copy (the CSS lifts the copy to the top of the hero). On a phone it
+  // sits behind the board.
+  var L = { x: 0, y: 0, size: 0 };
+  function layout() {
+    var copy = hero.querySelector('.hero-copy');
+    var h = hero.getBoundingClientRect();
+    if (W < 820 || !copy) {
+      // a phone: centred on the board and wider than it, so the mountain frames it
+      var b = stage.getBoundingClientRect();
+      L = { x: W * 0.5, y: b.height ? b.top - h.top + b.height * 0.42 : H * 0.3, size: W * 1.05 };
+      return;
+    }
+    var c = copy.getBoundingClientRect();
+    // the space under the copy that is on screen at the top of the page (the hero can run past the fold)
+    var bottom = Math.min(H, window.innerHeight - Math.max(h.top + window.scrollY, 0));
+    var top = c.bottom - h.top + 20, free = bottom - top - 44;
+    // never smaller than 220 px: on a page with long copy it runs on below the fold rather than under the words
+    var size = Math.min(Math.max(free, 220), c.width * 0.95);
+    L = { x: c.left - h.left + c.width * 0.42, y: top + size / 2, size: size };
   }
+  function focus() { return L; }
   function zGlobe() { return Math.log(Math.min(W, H) * (W < 820 ? 0.55 : 0.46)); }
   function zMountain(g) {
     // no map of it yet (open to order, not drawn): hold on its region (~1400 km) with its marker
     if (g.empty) return Math.log(Math.min(W, H) / 0.22);
-    // fit the mountain's box into half the shorter side
+    // fit the mountain's box into its square
     var b = g.bbox, span = Math.max((b[2] - b[0]) * Math.cos(g.lat * RAD), b[3] - b[1]) * RAD;
-    return Math.log(Math.min(W, H) * 0.5 / Math.max(span, 1e-4));
+    return Math.log(L.size * 0.8 / Math.max(span, 1e-4));
   }
 
   function resize() {
@@ -78,6 +104,7 @@
     DPR = Math.min(window.devicePixelRatio || 1, 2);
     W = r.width; H = r.height;
     canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+    layout();
     if (view.geo && !anim) view.z = zMountain(view.geo);
     else if (!view.geo && !anim) view.z = zGlobe();
     draw();
@@ -138,11 +165,11 @@
         ctx.lineWidth = 1; ctx.strokeStyle = ink(0.22 * wa); ctx.stroke();
       }
       ctx.lineWidth = 1;
-      path(graticule(), 2); ctx.strokeStyle = ink(0.06 * wa); ctx.stroke();
+      path(graticule(), 2); ctx.strokeStyle = ink(0.08 * wa); ctx.stroke();
       if (world) {
-        path(world.states, 2); ctx.strokeStyle = ink(0.12 * wa); ctx.stroke();
-        path(world.borders, 2); ctx.strokeStyle = ink(0.18 * wa); ctx.stroke();
-        path(world.coast, 2); ctx.strokeStyle = ink(0.34 * wa); ctx.stroke();
+        path(world.states, 2); ctx.strokeStyle = ink(0.18 * wa); ctx.stroke();
+        path(world.borders, 2); ctx.strokeStyle = ink(0.26 * wa); ctx.stroke();
+        path(world.coast, 2); ctx.strokeStyle = ink(0.46 * wa); ctx.stroke();
       }
     }
     var g = view.geo;
@@ -151,10 +178,17 @@
       var ma = view.a * Math.max(0, Math.min(1, (view.z - zMountain(g) + 2.4) / 2.0));
       if (ma > 0.01) {
         ctx.lineWidth = 1;
-        path(g.contours, 2); ctx.strokeStyle = ink(0.09 * ma); ctx.stroke();
-        path(g.runs, 2); ctx.strokeStyle = ink(0.17 * ma); ctx.stroke();
+        path(g.contours, 2); ctx.strokeStyle = ink(0.16 * ma); ctx.stroke();
+        path(g.runs, 2); ctx.strokeStyle = ink(0.3 * ma); ctx.stroke();
         ctx.lineWidth = 1.5;
-        path(g.lifts, 2); ctx.strokeStyle = ink(0.42 * ma); ctx.stroke();
+        path(g.lifts, 2); ctx.strokeStyle = ink(0.68 * ma); ctx.stroke();
+        // a soft round edge instead of the topo box's square one (it widens away as the zoom leaves)
+        var out = L.size * (0.85 + (1 - ma) * 4);
+        var fade = ctx.createRadialGradient(P.fx, P.fy, L.size * 0.4, P.fx, P.fy, out);
+        fade.addColorStop(0, '#000'); fade.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.globalCompositeOperation = 'destination-in';
+        ctx.fillStyle = fade; ctx.fillRect(0, 0, W, H);
+        ctx.globalCompositeOperation = 'source-over';
       }
       label(g, view.a);
     }
@@ -182,14 +216,14 @@
   function label(g, a) {
     var t = g.name.toUpperCase(), c = Math.abs(g.lat).toFixed(2) + '°' + (g.lat >= 0 ? 'N' : 'S') + '  ' +
       Math.abs(g.lon).toFixed(2) + '°' + (g.lon >= 0 ? 'E' : 'W');
-    var x = P.fx, y = P.fy + Math.min(W, H) * 0.27 + 18;
+    var x = P.fx, y = Math.min(P.fy + L.size / 2 + 18, H - 30);
     if (W < 820) return;  // on a phone the board covers the mountain; the slide caption names it
     ctx.textAlign = 'center';
     ctx.font = '600 11px ui-monospace,SFMono-Regular,Menlo,monospace';
-    ctx.fillStyle = ink(0.55 * a);
+    ctx.fillStyle = ink(0.7 * a);
     ctx.fillText(t.split('').join(' '), x, y);
     ctx.font = '400 11px ui-monospace,SFMono-Regular,Menlo,monospace';
-    ctx.fillStyle = ink(0.35 * a);
+    ctx.fillStyle = ink(0.45 * a);
     ctx.fillText(c, x, y + 16);
   }
 
@@ -250,7 +284,9 @@
   }
 
   stage.addEventListener('stage:change', function (ev) { go(ev.detail.to); });
-  window.addEventListener('resize', function () { if (!anim) resize(); });
+  window.addEventListener('resize', resize);
+  // the copy's height (and so the free space) settles once the web font is in
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(resize);
 
   resize();
   load(root + 'assets/geo/world.json').then(function (w) {

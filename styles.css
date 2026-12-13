@@ -58,6 +58,8 @@ h3{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
 .hero .from{color:var(--ice)}
 .hero-img{border-radius:var(--r);width:auto;max-width:100%;max-height:min(720px,80svh);margin:0 auto}
 .hero-shot{display:flex;justify-content:center}
+/* with a globe behind, the copy rises to the top so the mountain has the space under it */
+.hero:has(.stage[data-globe]) .hero-copy{align-self:start;padding-top:min(6svh,48px)}
 .crumbs ol{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:#8d98a8}
 .crumbs li+li:before{content:"/";margin-right:6px;color:#4a5361}
 .crumbs a{color:#a9b4c4;text-decoration:none}.crumbs a:hover{color:#fff}
@@ -232,6 +234,7 @@ h3{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
   .hero{padding:22px 0 40px}
   .hero-full{min-height:auto}
   .hero-grid,.split{grid-template-columns:1fr;gap:26px}
+  .hero:has(.stage[data-globe]) .hero-copy{padding-top:0}
   .hero-shot{order:-1}
   .board img{max-height:62svh}
   .globe{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 40%,transparent 72%);mask-image:linear-gradient(180deg,#000 0,#000 40%,transparent 72%);opacity:.8}

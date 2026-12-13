@@ -307,7 +307,8 @@
     stop(); if (coast) { cancelAnimationFrame(coast); coast = null; }
     var p = local(e);
     ptrs[e.pointerId] = p;
-    canvas.setPointerCapture && canvas.setPointerCapture(e.pointerId);
+    // capture keeps a drag going off the canvas; a pointer the browser already let go of cannot be captured
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) { console.warn('map: drag without pointer capture', err.name); }
     drag = { x: p.x, y: p.y, x0: p.x, y0: p.y, t: performance.now(), moved: 0, pinch: pinchDist(), z: view.z };
     vel = { lon: 0, lat: 0 };
   });

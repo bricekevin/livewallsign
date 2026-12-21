@@ -44,11 +44,6 @@
   "render_sha256": "9fafaf6b658cf31b7ce36d374f16477f524bd5dc35d89bca82c51116ee37d2a9",
   "leds": 10
  },
- "snowbird": {
-  "layout_version": 16,
-  "render_sha256": "639d223cee28d7555832ed82d10a7d30b2a33258b23a13e3959f1cd513f00b5a",
-  "leds": 11
- },
  "solitude": {
   "layout_version": 17,
   "render_sha256": "23df5559351d1f799b2867efacc9030d9bc441eb7c3b275e4b3944f30ea73368",

@@ -1,38 +1,38 @@
 {
  "/": {
-  "hash": "9092da2aa30251bb",
+  "hash": "e00325b472c0e86b",
   "date": "2026-12-22"
  },
  "/lift-maps/": {
-  "hash": "55d731dd4724cd68",
+  "hash": "953a8a2fb4ba9074",
   "date": "2026-12-22"
  },
  "/lift-maps/snowbird/": {
-  "hash": "8f569de3cea8cf4c",
+  "hash": "5ad876286ce8cc90",
   "date": "2026-12-22"
  },
  "/lift-maps/alta/": {
-  "hash": "7ddc1cd699389878",
+  "hash": "fe976f2068b1f4ba",
   "date": "2026-12-22"
  },
  "/lift-maps/brighton/": {
-  "hash": "4c4c5c49c1d5126c",
+  "hash": "3bdad15d5f435302",
   "date": "2026-12-22"
  },
  "/lift-maps/solitude/": {
-  "hash": "e6d232e47c1eff43",
+  "hash": "e93808e7981f53f7",
   "date": "2026-12-22"
  },
  "/lift-maps/little-cottonwood/": {
-  "hash": "70912cad0c16041b",
+  "hash": "10bf29fea04391dc",
   "date": "2026-12-22"
  },
  "/lift-maps/big-cottonwood/": {
-  "hash": "b2975e650e203797",
+  "hash": "9065ab0d20389c85",
   "date": "2026-12-22"
  },
  "/lift-maps/cottonwood-canyons/": {
-  "hash": "48b028d9ef7fc4a5",
+  "hash": "c553b9d5b826a92c",
   "date": "2026-12-22"
  },
  "/lift-maps/park-city/": {
@@ -40,31 +40,31 @@
   "date": "2026-12-11"
  },
  "/lift-maps/steamboat/": {
-  "hash": "25a80d9963504697",
+  "hash": "ae8b6e10293b147c",
   "date": "2026-12-22"
  },
  "/lift-maps/winter-park/": {
-  "hash": "147f42d25b90917e",
+  "hash": "dc80917cd5baf1bb",
   "date": "2026-12-22"
  },
  "/lift-maps/arapahoe-basin/": {
-  "hash": "ee1f33b977ca1819",
+  "hash": "4d0b115ceead581d",
   "date": "2026-12-22"
  },
  "/lift-maps/vail/": {
-  "hash": "58b97c5098bd8b38",
+  "hash": "a3938e4411db1af1",
   "date": "2026-12-22"
  },
  "/lift-maps/breckenridge/": {
-  "hash": "709ef501166179dc",
+  "hash": "5fecaaa8ec07ea09",
   "date": "2026-12-22"
  },
  "/lift-maps/keystone/": {
-  "hash": "c3de3917863e6c1e",
+  "hash": "69320478db9013d3",
   "date": "2026-12-22"
  },
  "/lift-maps/snowmass/": {
-  "hash": "0a418ffcf0af427e",
+  "hash": "b0bb4fdd7e80ca50",
   "date": "2026-12-22"
  },
  "/lift-maps/copper-mountain/": {
@@ -72,27 +72,27 @@
   "date": "2026-12-11"
  },
  "/lift-maps/mammoth/": {
-  "hash": "d8825981a1ed56f8",
+  "hash": "f3e98abc02fcfce8",
   "date": "2026-12-22"
  },
  "/lift-maps/china-peak/": {
-  "hash": "944b2efe1c07a043",
+  "hash": "be8ab5cb229530f4",
   "date": "2026-12-22"
  },
  "/lift-maps/bear-valley/": {
-  "hash": "a7dc061dc29a1755",
+  "hash": "6d15d308ad24d7e5",
   "date": "2026-12-22"
  },
  "/lift-maps/mountain-high/": {
-  "hash": "7f2c8c03fc169396",
+  "hash": "8a33d231b99967f6",
   "date": "2026-12-22"
  },
  "/lift-maps/palisades-tahoe/": {
-  "hash": "fce072190ae70bcb",
+  "hash": "6f9a0fb6d034363a",
   "date": "2026-12-22"
  },
  "/lift-maps/big-sky/": {
-  "hash": "9cd84d9a72c18776",
+  "hash": "00db90a38914c3b1",
   "date": "2026-12-22"
  },
  "/lift-maps/jackson-hole/": {
@@ -100,23 +100,23 @@
   "date": "2026-12-11"
  },
  "/lift-maps/whistler/": {
-  "hash": "85e59b904b312b8f",
+  "hash": "73a402542a52d080",
   "date": "2026-12-22"
  },
  "/lift-maps/lake-louise/": {
-  "hash": "de9ecd49e203d9ab",
+  "hash": "a39b11452992289a",
   "date": "2026-12-22"
  },
  "/lift-maps/sunshine-village/": {
-  "hash": "d9b8021657f2190f",
+  "hash": "a266774cd737c31b",
   "date": "2026-12-22"
  },
  "/lift-maps/bryce-resort/": {
-  "hash": "b7c05430fc19a27e",
+  "hash": "fdd7ab29b63d935a",
   "date": "2026-12-22"
  },
  "/lift-maps/sunday-river/": {
-  "hash": "f30f4a535f2d0f1e",
+  "hash": "e07e4a88524a9e5a",
   "date": "2026-12-22"
  },
  "/lift-maps/sugarloaf/": {
@@ -128,135 +128,135 @@
   "date": "2026-12-19"
  },
  "/lift-maps/utah/": {
-  "hash": "361b37760c18b846",
+  "hash": "23af2a1ac1e0f447",
   "date": "2026-12-22"
  },
  "/lift-maps/colorado/": {
-  "hash": "eef0e6269ca405e0",
+  "hash": "acf45f746b00ca37",
   "date": "2026-12-22"
  },
  "/lift-maps/california/": {
-  "hash": "0319aed8d6e66ea8",
+  "hash": "c2ee60e80a608a42",
   "date": "2026-12-22"
  },
  "/lift-maps/canada/": {
-  "hash": "1ca7dca16299e78c",
+  "hash": "9ef5d2cf37cab6c2",
   "date": "2026-12-22"
  },
  "/lift-maps/east-coast/": {
-  "hash": "e45a37b4c5d95b64",
+  "hash": "428c1219cc6ff770",
   "date": "2026-12-22"
  },
  "/lift-maps/ikon-pass/": {
-  "hash": "0c78480bce6e9fd1",
+  "hash": "3e11505928d04fc4",
   "date": "2026-12-22"
  },
  "/lift-maps/epic-pass/": {
-  "hash": "2e4fbec96a5da3ac",
+  "hash": "18b991b9a057a5b5",
   "date": "2026-12-22"
  },
  "/lift-status/": {
-  "hash": "2655be1dfc8c8e4d",
+  "hash": "013772e9f2b32dcf",
   "date": "2026-12-22"
  },
  "/lift-status/snowbird/": {
-  "hash": "f349e6351c98cdc1",
+  "hash": "7a2182a07a995547",
   "date": "2026-12-22"
  },
  "/lift-status/alta/": {
-  "hash": "948717b0a55cb840",
+  "hash": "251cf88cfe7d78cd",
   "date": "2026-12-22"
  },
  "/lift-status/brighton/": {
-  "hash": "b33502a29dc85b81",
+  "hash": "a3bfb0275194903d",
   "date": "2026-12-22"
  },
  "/lift-status/solitude/": {
-  "hash": "ddea442b8e804a88",
+  "hash": "404b8e73c9953e8b",
   "date": "2026-12-22"
  },
  "/lift-status/little-cottonwood/": {
-  "hash": "d98ef5cae3b799ec",
+  "hash": "2562c327ff0f8eea",
   "date": "2026-12-22"
  },
  "/lift-status/big-cottonwood/": {
-  "hash": "9bd84b76283ec253",
+  "hash": "2a848b657ce54290",
   "date": "2026-12-22"
  },
  "/lift-status/cottonwood-canyons/": {
-  "hash": "a6408dde92cf0317",
+  "hash": "f82c2dc76886fac1",
   "date": "2026-12-22"
  },
  "/lift-status/steamboat/": {
-  "hash": "4d7848ac37c60b33",
+  "hash": "0f35495a1dc543e1",
   "date": "2026-12-22"
  },
  "/lift-status/winter-park/": {
-  "hash": "a263e71ba0e6ad3d",
+  "hash": "1bd8fc41c0b74819",
   "date": "2026-12-22"
  },
  "/lift-status/arapahoe-basin/": {
-  "hash": "813c244aa9f1ec3f",
+  "hash": "9f3ace8ac5113bf8",
   "date": "2026-12-22"
  },
  "/lift-status/vail/": {
-  "hash": "0c495c45c0d3e491",
+  "hash": "fef8f936b98fd458",
   "date": "2026-12-22"
  },
  "/lift-status/breckenridge/": {
-  "hash": "f0e1af48f0958e6f",
+  "hash": "56ee051348d21036",
   "date": "2026-12-22"
  },
  "/lift-status/keystone/": {
-  "hash": "8271d02ee2f4e035",
+  "hash": "63e81f44bc85246d",
   "date": "2026-12-22"
  },
  "/lift-status/snowmass/": {
-  "hash": "583ceb8ecf86d381",
+  "hash": "50d0a94f621207cd",
   "date": "2026-12-22"
  },
  "/lift-status/china-peak/": {
-  "hash": "e3a3f061d6bceaf0",
+  "hash": "fa415e3c372dfa5a",
   "date": "2026-12-22"
  },
  "/lift-status/bear-valley/": {
-  "hash": "dfd32eb5ba1a4a10",
+  "hash": "960d49507776ff03",
   "date": "2026-12-22"
  },
  "/lift-status/palisades-tahoe/": {
-  "hash": "6b1c324aa77f5c7c",
+  "hash": "b67c1f5ae36342aa",
   "date": "2026-12-22"
  },
  "/lift-status/big-sky/": {
-  "hash": "8cc9dc738b589221",
+  "hash": "0ae1da500078908f",
   "date": "2026-12-22"
  },
  "/lift-status/whistler/": {
-  "hash": "63eedcde54bc6fda",
+  "hash": "f4aac5ab75b535b5",
   "date": "2026-12-22"
  },
  "/lift-status/lake-louise/": {
-  "hash": "5df209b6a0dd4614",
+  "hash": "7f6d98656cd10003",
   "date": "2026-12-22"
  },
  "/lift-status/sunshine-village/": {
-  "hash": "cc115cfaf77aa80e",
+  "hash": "5004938b50d5ff8c",
   "date": "2026-12-22"
  },
  "/lift-status/bryce-resort/": {
-  "hash": "86f6b5a667f097f6",
+  "hash": "86ed1952505d0dcd",
   "date": "2026-12-22"
  },
  "/gifts-for-skiers/": {
-  "hash": "97adc345e81a6f1c",
+  "hash": "af2f39ce33135e29",
   "date": "2026-12-22"
  },
  "/how-it-works/": {
-  "hash": "0e5f87160af25f2c",
+  "hash": "8a6f5a7939931973",
   "date": "2026-12-22"
  },
  "/compare/lift-map-vs-resort-app/": {
-  "hash": "9416b56d23850e5c",
+  "hash": "816b6060cf4cfc4b",
   "date": "2026-12-22"
  },
  "/compare/lift-map-vs-webcam/": {
@@ -264,7 +264,7 @@
   "date": "2026-12-12"
  },
  "/train-maps/coaster/": {
-  "hash": "a5a9d4cbcbc2185d",
+  "hash": "49ea095d115be186",
   "date": "2026-12-22"
  },
  "/try-your-mountain/": {
@@ -272,7 +272,7 @@
   "date": "2026-12-19"
  },
  "/map/": {
-  "hash": "42c533e7fdbfef37",
+  "hash": "f9ebb91d4cda4f68",
   "date": "2026-12-22"
  }
 }

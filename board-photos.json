@@ -49,11 +49,6 @@
   "render_sha256": "23df5559351d1f799b2867efacc9030d9bc441eb7c3b275e4b3944f30ea73368",
   "leds": 8
  },
- "steamboat": {
-  "layout_version": 20,
-  "render_sha256": "2e091946de2c020bbba11e197a41ef2cb49cdce9ccbc8334ecb277e0da501767",
-  "leds": 18
- },
  "sunday-river": {
   "layout_version": 7,
   "render_sha256": "82f1fccfef1381d0e5fcfd0c9b54a60238389a58bc9f9a0e59d4af25ec67df45",
